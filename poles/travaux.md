@@ -2,12 +2,13 @@
 
 # Travaux & maintenance
 
-<sub>16 actus · priorité haute</sub>
+<sub>17 actus · priorité haute</sub>
 
 > Marchés de travaux et de maintenance des bâtiments, suivis avec la direction : CCAG travaux, réception des travaux, garanties, maintenance multitechnique, contrôles réglementaires, sécurité incendie, amiante, indices BT.
 
 ## Novembre 2026
 
+- **dim. 29 nov.** · [Source inaccessible : le lien fourni mène à une page de cookies, pas à l'article](../veille/2026-11/2026-11-29/source-inaccessible-le-lien-fourni-mene-a-une-page-de-cookie.md) <sub>· Exécution des marchés · 6.3/10</sub>
 - **sam. 28 nov.** · [Arrêt de chantier : article inaccessible, aucune veille possible](../veille/2026-11/2026-11-28/arret-de-chantier-article-inaccessible-aucune-veille-possibl.md) <sub>· Exécution des marchés · **Utile CPAM** · 6.3/10</sub>
 - **sam. 28 nov.** · [Source inaccessible : page de consentement Google, aucun contenu juridique exploitable](../veille/2026-11/2026-11-28/source-inaccessible-page-de-consentement-google-aucun-conten.md) <sub>· Exécution des marchés · **Utile CPAM** · 6.3/10</sub>
 - **jeu. 26 nov.** · [CCAG Travaux : pénalités de retard au 1/3 000, plafond de 10 %](../veille/2026-11/2026-11-26/ccag-travaux-penalites-de-retard-au-1-3-000-plafond-de-10.md) <sub>· Exécution des marchés · 6.3/10</sub>

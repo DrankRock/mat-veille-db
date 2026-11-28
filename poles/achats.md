@@ -2,12 +2,14 @@
 
 # Achats
 
-<sub>51 actus · priorité haute</sub>
+<sub>53 actus · priorité haute</sub>
 
 > Passation et stratégie d'achat de la caisse : procédures, seuils, mutualisation avec l'Ucanss, l'UGAP ou les caisses de la région, clauses sociales et environnementales, relation fournisseurs.
 
 ## Novembre 2026
 
+- **dim. 29 nov.** · [Marché de couverture santé des agents : article non accessible, aucune information exploitable](../veille/2026-11/2026-11-29/marche-de-couverture-sante-des-agents-article-non-accessible.md) <sub>· Procédures · 6.3/10</sub>
+- **dim. 29 nov.** · [Source inaccessible : le lien fourni mène à une page de cookies, pas à l'article](../veille/2026-11/2026-11-29/source-inaccessible-le-lien-fourni-mene-a-une-page-de-cookie.md) <sub>· Exécution des marchés · 6.3/10</sub>
 - **sam. 28 nov.** · [Un décret crée l'autorité de référence de l'IA et du numérique de l'Etat](../veille/2026-11/2026-11-28/un-decret-cree-l-autorite-de-reference-de-l-ia-et-du-numeriq.md) <sub>· Dématérialisation · 7.5/10</sub>
 - **sam. 28 nov.** · [IA en santé : un guide CNIL-HAS en 11 fiches, de l'achat à la fin de vie du système](../veille/2026-11/2026-11-28/ia-en-sante-un-guide-cnil-has-en-11-fiches-de-l-achat-a-la-f.md) <sub>· Santé & protection sociale · **Toutes les caisses** · 7.5/10</sub>
 - **sam. 28 nov.** · [Source inaccessible : page de consentement Google, aucun contenu juridique exploitable](../veille/2026-11/2026-11-28/source-inaccessible-page-de-consentement-google-aucun-conten.md) <sub>· Exécution des marchés · **Utile CPAM** · 6.3/10</sub>

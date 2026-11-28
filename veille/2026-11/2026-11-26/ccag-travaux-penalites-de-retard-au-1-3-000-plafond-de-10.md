@@ -60,8 +60,9 @@ Cette fiche sera à reprendre si le contenu de l'article devient accessible.
 | Source | Article | Date |
 | --- | --- | --- |
 | **Reda KOHEN** | [Lire l'original](<https://consent.google.com/m?continue=https://news.google.com/rss/articles/CBMimwFBVV95cUxNdGU4b2xUSVEwU0VtY1hodlBLLWhoRDlyNFlzMWFHdTFQczlwaFgxdjEwZUkwTk5iWS14ZDllczNyejh6aVdlTFZtM19qV1lla0dHWHVXclI0MlZhVEtSZ3Ytbzg1ZDZoaWU4TURrOXpYR29GVzdMNktzSF9LZHFKS1FBUDR6ZzhXOVVheF9qeDFHQ3hwaXVRbXEzUQ?oc%3D5&gl=FR&m=0&pc=n&cm=2&hl=fr&src=1>) | 22 nov. |
+| Hassan KOHEN | [Intempéries sur un chantier de marché public : comment contester les pénalités de retard ?](<https://consent.google.com/m?continue=https://news.google.com/rss/articles/CBMigwFBVV95cUxNSV9qblpXWUs5V3ByeUxLOVlDc0h0cTZUODhOcjZDZVhDUnFmTlJ2VUc2YVhNb3FqeGJQVlh0amtpYXVTdDZqOWVDd3h3M1B0Q0c2bkFram13b3FJUFVSNFJaRl9wMjFyWFFyUDZ0SmQ2RkdVcEVVVkNQTDhmQkFrQ05kVQ?oc%3D5&gl=FR&m=0&pc=n&cm=2&hl=fr&src=1>) | 27 nov. |
 
-<sub>Source unique · 1 source</sub>
+<sub>Recoupé · 2 sources</sub>
 
 <sub>Mots-clés : ccag travaux, pénalités de retard, 1/3 000, plafond 10 %</sub>
 

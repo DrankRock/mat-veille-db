@@ -2,12 +2,13 @@
 
 # Droit (perso)
 
-<sub>13 actus · priorité perso</sub>
+<sub>14 actus · priorité perso</sub>
 
 > Droit public et jurisprudence sans effet pratique direct pour un pôle : intérêt personnel de la lectrice.
 
 ## Novembre 2026
 
+- **dim. 29 nov.** · [Marché de couverture santé des agents : article non accessible, aucune information exploitable](../veille/2026-11/2026-11-29/marche-de-couverture-sante-des-agents-article-non-accessible.md) <sub>· Procédures · 6.3/10</sub>
 - **sam. 28 nov.** · [Un décret crée l'autorité de référence de l'IA et du numérique de l'Etat](../veille/2026-11/2026-11-28/un-decret-cree-l-autorite-de-reference-de-l-ia-et-du-numeriq.md) <sub>· Dématérialisation · 7.5/10</sub>
 - **sam. 28 nov.** · [IA en santé : un guide CNIL-HAS en 11 fiches, de l'achat à la fin de vie du système](../veille/2026-11/2026-11-28/ia-en-sante-un-guide-cnil-has-en-11-fiches-de-l-achat-a-la-f.md) <sub>· Santé & protection sociale · **Toutes les caisses** · 7.5/10</sub>
 - **jeu. 26 nov.** · [Médiation : le Conseil d'État restreindrait son contrôle à la disproportion manifeste](../veille/2026-11/2026-11-26/mediation-le-conseil-d-etat-restreindrait-son-controle-a-la.md) <sub>· Jurisprudence · 6.3/10</sub>

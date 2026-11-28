@@ -2,7 +2,12 @@
 
 # Novembre 2026
 
-<sub>‹ [Octobre 2026](../2026-10/README.md) · 16 éditions · 26 actus</sub>
+<sub>‹ [Octobre 2026](../2026-10/README.md) · 17 éditions · 28 actus</sub>
+
+## [Dimanche 29 novembre 2026](2026-11-29.md)
+
+- [Marché de couverture santé des agents : article non accessible, aucune information exploitable](2026-11-29/marche-de-couverture-sante-des-agents-article-non-accessible.md) <sub>· `Achats` `Droit (perso)` · Procédures · L'Argus de l'assurance · 6.3/10</sub>
+- [Source inaccessible : le lien fourni mène à une page de cookies, pas à l'article](2026-11-29/source-inaccessible-le-lien-fourni-mene-a-une-page-de-cookie.md) <sub>· `Achats` `Travaux & maintenance` · Exécution des marchés · Reda KOHEN · 6.3/10</sub>
 
 ## [Samedi 28 novembre 2026](2026-11-28.md)
 
