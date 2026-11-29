@@ -2,7 +2,15 @@
 
 # Novembre 2026
 
-<sub>‹ [Octobre 2026](../2026-10/README.md) · 17 éditions · 28 actus</sub>
+<sub>‹ [Octobre 2026](../2026-10/README.md) · 18 éditions · 33 actus</sub>
+
+## [Lundi 30 novembre 2026](2026-11-30.md)
+
+- [L’Ucanss consacre une semaine aux transitions écologique, énergétique et numérique](2026-11-30/l-ucanss-consacre-une-semaine-aux-transitions-ecologique-ene.md) <sub>· `Achats` `Patrimoine` · Achat durable · **Toutes les caisses** · Ucanss · 9.3/10</sub>
+- [Un guide de la DAJ de Bercy pour acheter des solutions d'intelligence artificielle](2026-11-30/un-guide-de-la-daj-de-bercy-pour-acheter-des-solutions-d-int.md) <sub>· `Achats` · Procédures · **Toutes les caisses** · EFE Droit des contrats publics · 8.5/10</sub>
+- [Notation exponentielle : la procédure est annulée, faute d'avoir justifié la formule](2026-11-30/notation-exponentielle-la-procedure-est-annulee-faute-d-avoi.md) <sub>· `Achats` · Jurisprudence · Agorapublix · 7.3/10</sub>
+- [Crédit-bail : une clause d'indemnité de résiliation trop lourde est illicite](2026-11-30/credit-bail-une-clause-d-indemnite-de-resiliation-trop-lourd.md) <sub>· `Achats` `Droit (perso)` · Jurisprudence · EFE Droit des contrats publics · 7/10</sub>
+- [Résiliation, spécifications techniques, marché « en cours » : trois décisions à retenir](2026-11-30/resiliation-specifications-techniques-marche-en-cours-trois.md) <sub>· `Achats` `Travaux & maintenance` · Jurisprudence · EFE Droit des contrats publics · 7/10</sub>
 
 ## [Dimanche 29 novembre 2026](2026-11-29.md)
 

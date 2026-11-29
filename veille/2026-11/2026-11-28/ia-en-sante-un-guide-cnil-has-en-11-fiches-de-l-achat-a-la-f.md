@@ -80,8 +80,9 @@ Reste une question pratique : qui, dans la structure, doit lire les onze fiches 
 | Source | Article | Date |
 | --- | --- | --- |
 | **Landot & associés** | [Lire l'original](<https://blog.landot-avocats.net/2026/11/27/ia-en-contexte-de-soins-un-guide-cnil-has/>) | 27 nov. |
+| CNIL | [IA en contexte de soins : accompagner le bon usage avec le guide CNIL et HAS](<https://www.cnil.fr/fr/ia-en-soins-guide-has-cnil>) | 27 nov. |
 
-<sub>Source unique · 1 source</sub>
+<sub>Recoupé · 2 sources</sub>
 
 <sub>Mots-clés : ia en soins, guide cnil has, acquisition, données de santé</sub>
 

@@ -2,12 +2,13 @@
 
 # Toutes les éditions
 
-<sub>49 éditions · 99 actus depuis le 28 septembre 2026</sub>
+<sub>50 éditions · 104 actus depuis le 28 septembre 2026</sub>
 
 ## [Novembre 2026](2026-11/README.md)
 
 | Jour | Actus | À la une |
 | --- | --- | --- |
+| [lun. 30 nov.](2026-11/2026-11-30.md) | 5 | [L’Ucanss consacre une semaine aux transitions écologique, énergétique et numérique](2026-11/2026-11-30/l-ucanss-consacre-une-semaine-aux-transitions-ecologique-ene.md) |
 | [dim. 29 nov.](2026-11/2026-11-29.md) | 2 | [Marché de couverture santé des agents : article non accessible, aucune information exploitable](2026-11/2026-11-29/marche-de-couverture-sante-des-agents-article-non-accessible.md) |
 | [sam. 28 nov.](2026-11/2026-11-28.md) | 5 | [Versement forfaitaire à l'Acoss : une décision publiée au Journal officiel](2026-11/2026-11-28/versement-forfaitaire-a-l-acoss-une-decision-publiee-au-jour.md) |
 | [ven. 27 nov.](2026-11/2026-11-27.md) | 1 | [Facturation électronique public-privé : source inaccessible, à vérifier avant diffusion](2026-11/2026-11-27/facturation-electronique-public-prive-source-inaccessible-a.md) |

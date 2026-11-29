@@ -2,12 +2,17 @@
 
 # Achats
 
-<sub>53 actus · priorité haute</sub>
+<sub>58 actus · priorité haute</sub>
 
 > Passation et stratégie d'achat de la caisse : procédures, seuils, mutualisation avec l'Ucanss, l'UGAP ou les caisses de la région, clauses sociales et environnementales, relation fournisseurs.
 
 ## Novembre 2026
 
+- **lun. 30 nov.** · [L’Ucanss consacre une semaine aux transitions écologique, énergétique et numérique](../veille/2026-11/2026-11-30/l-ucanss-consacre-une-semaine-aux-transitions-ecologique-ene.md) <sub>· Achat durable · **Toutes les caisses** · 9.3/10</sub>
+- **lun. 30 nov.** · [Un guide de la DAJ de Bercy pour acheter des solutions d'intelligence artificielle](../veille/2026-11/2026-11-30/un-guide-de-la-daj-de-bercy-pour-acheter-des-solutions-d-int.md) <sub>· Procédures · **Toutes les caisses** · 8.5/10</sub>
+- **lun. 30 nov.** · [Notation exponentielle : la procédure est annulée, faute d'avoir justifié la formule](../veille/2026-11/2026-11-30/notation-exponentielle-la-procedure-est-annulee-faute-d-avoi.md) <sub>· Jurisprudence · 7.3/10</sub>
+- **lun. 30 nov.** · [Crédit-bail : une clause d'indemnité de résiliation trop lourde est illicite](../veille/2026-11/2026-11-30/credit-bail-une-clause-d-indemnite-de-resiliation-trop-lourd.md) <sub>· Jurisprudence · 7/10</sub>
+- **lun. 30 nov.** · [Résiliation, spécifications techniques, marché « en cours » : trois décisions à retenir](../veille/2026-11/2026-11-30/resiliation-specifications-techniques-marche-en-cours-trois.md) <sub>· Jurisprudence · 7/10</sub>
 - **dim. 29 nov.** · [Marché de couverture santé des agents : article non accessible, aucune information exploitable](../veille/2026-11/2026-11-29/marche-de-couverture-sante-des-agents-article-non-accessible.md) <sub>· Procédures · 6.3/10</sub>
 - **dim. 29 nov.** · [Source inaccessible : le lien fourni mène à une page de cookies, pas à l'article](../veille/2026-11/2026-11-29/source-inaccessible-le-lien-fourni-mene-a-une-page-de-cookie.md) <sub>· Exécution des marchés · 6.3/10</sub>
 - **sam. 28 nov.** · [Un décret crée l'autorité de référence de l'IA et du numérique de l'Etat](../veille/2026-11/2026-11-28/un-decret-cree-l-autorite-de-reference-de-l-ia-et-du-numeriq.md) <sub>· Dématérialisation · 7.5/10</sub>
