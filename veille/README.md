@@ -2,7 +2,13 @@
 
 # Toutes les éditions
 
-<sub>50 éditions · 104 actus depuis le 28 septembre 2026</sub>
+<sub>51 éditions · 104 actus depuis le 28 septembre 2026</sub>
+
+## [Décembre 2026](2026-12/README.md)
+
+| Jour | Actus | À la une |
+| --- | --- | --- |
+| [mar. 1er déc.](2026-12/2026-12-01.md) | — | <sub>Rien de nouveau</sub> |
 
 ## [Novembre 2026](2026-11/README.md)
 
