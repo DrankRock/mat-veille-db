@@ -86,8 +86,9 @@ Sur la notion de « en cours », le résumé est net sur la solution, mais il ne
 | Source | Article | Date |
 | --- | --- | --- |
 | **EFE Droit des contrats publics** | [Lire l'original](<https://droit-des-contrats-publics.efe.fr/2026/11/29/passation-2/>) | 29 nov. |
+| Legibase Commande publique | [Résiliation d'un marché public pour motif d’intérêt général : régime d’indemnisation des investissements du titulaire](<https://commande-publique.collectivites.legibase.fr/actualites/veille-juridique/resiliation-dun-marche-public-pour-motif-dinteret-general-regime>) | 1 déc. |
 
-<sub>Source unique · 1 source</sub>
+<sub>Recoupé · 2 sources</sub>
 
 <sub>Mots-clés : résiliation intérêt général, indemnisation titulaire, ce 502797, marché de travaux, frais engagés</sub>
 
