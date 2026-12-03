@@ -2,12 +2,13 @@
 
 # Toutes les éditions
 
-<sub>52 éditions · 104 actus depuis le 28 septembre 2026</sub>
+<sub>53 éditions · 106 actus depuis le 28 septembre 2026</sub>
 
 ## [Décembre 2026](2026-12/README.md)
 
 | Jour | Actus | À la une |
 | --- | --- | --- |
+| [jeu. 3 déc.](2026-12/2026-12-03.md) | 2 | [Facturation électronique : facultative d'abord dans le PLF 2027, selon Medias24](2026-12/2026-12-03/facturation-electronique-facultative-d-abord-dans-le-plf-202.md) |
 | [mer. 2 déc.](2026-12/2026-12-02.md) | — | <sub>Rien de nouveau</sub> |
 | [mar. 1er déc.](2026-12/2026-12-01.md) | — | <sub>Rien de nouveau</sub> |
 

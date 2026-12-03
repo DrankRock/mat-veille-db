@@ -61,8 +61,9 @@ Une fois ces pièces en main, la fiche pourra être reprise avec le contexte, ce
 | --- | --- | --- |
 | **L'Argus de l'assurance** | [Lire l'original](<https://consent.google.com/m?continue=https://news.google.com/rss/articles/CBMi4gJBVV95cUxQQjNDMlZyU0d5SnpXQ09tTnNudkNIUkJ6dHhYZEJkQTh0VHVLa1dCYmdWRGVtYi1TZkw5WEJpZGdieUtySlNwdk1tUW1MX0NMUkxBeWZMa184U0xNaURZbFhVSGdCYTJYRGJHWU9JYWtyY2VRVXFkRDdReEVhRk9PSEZNSTB3STRkc3JIT3l1UVdjaVE3N2lwUVVlUS1maVE0dnU0NzJJMHBsa3I3WFJWbjFQZWtEWVM1OEpNM1oxRW9oZzJuV2p5WF9wODdlTjNKNFREMHhQbUtUMkl4TVNXbEUyNEZFR1p5QjRSbjBCdmRZSUZUUXdMTHN5MHFMTDk1YndsQklQaS02QXZxZEVkYjdFVGRYSl9GWDdneDI4RGJVTm5ZbFRrQktOaVVJOFBiWlkwMkVCQ2VzVXJwWUN6V1JIWVhMeWQ4T0JmbnNaamM4TkhXYUpWQlRyYnBQelplcFE?oc%3D5&gl=FR&m=0&pc=n&cm=2&hl=fr&src=1>) | 27 nov. |
 | AEF info | [L'attribution à Alan de la couverture santé des salariés de l'Ucanss est examinée par la justice administrative](<https://consent.google.com/m?continue=https://news.google.com/rss/articles/CBMi4AFBVV95cUxQa1FVRzRmUW5BaGxqQXZET3NCUlNUWE8xTUNza2QxMGNzdnBobXk3cmt0ZjFKdU5ST21PN3drRUV2REVtMFpGXzBnazNWQmpUQmJSX1BDVWJCMUgyc0VEVEc0Zk5CbE9FRGxYdG40WkVjSGJhQkVmVTg3VGpJZ0NnLW9SZUJpNkJnZmViYjVxcWxWQ3JHSlQxVEVsd2s0Tkt4V3RZaDFJMHNzb2c0TlpKZG9peElROU1Oay1tcElRbU8yeF92S0FxNHoxcXNqNTV1WEZZZ0d6bWlHUHpVVFFDSg?oc%3D5&gl=FR&m=0&pc=n&cm=2&hl=fr&src=1>) | 1 déc. |
+| Les Echos | [Contrat santé de la Sécu : la justice tranche en faveur d'Alan et Allianz](<https://consent.google.com/m?continue=https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbXotUDg4V1d5V0RVNjMycEdqZjg1LXVZa0JMZ212bXZqOUR3eVI4MmVqdUdQMnFITXhxcjRGNzM5WDVPbThraDdsX3ByMElCTENMY3dqSUd2QWhMdUp2SW9pNVBHeHpkdDFMMDF5LWJxWGw4TmRrQlZFdXpvUzBtX2FDVlYwSmpiZF9VOG9qa3JmQjY0WnVDNmdSWTlhVFdGeDVaWFZ4Z3Z1d25ZZ2Y1cGNmeHFWbW1jMGdtRlhJYlhQZDNLYWlvU0otUlhZaXVpV3c?oc%3D5&gl=FR&m=0&pc=n&cm=2&hl=fr&src=1>) | 2 déc. |
 
-<sub>Recoupé · 2 sources</sub>
+<sub>Recoupé · 3 sources</sub>
 
 <sub>Mots-clés : marché assurance santé, alan, cloud act, contentieux, attribution</sub>
 

@@ -2,9 +2,13 @@
 
 # Travaux & maintenance
 
-<sub>18 actus · priorité haute</sub>
+<sub>19 actus · priorité haute</sub>
 
 > Marchés de travaux et de maintenance des bâtiments, suivis avec la direction : CCAG travaux, réception des travaux, garanties, maintenance multitechnique, contrôles réglementaires, sécurité incendie, amiante, indices BT.
+
+## Décembre 2026
+
+- **jeu. 3 déc.** · [Clause de sauvegarde en travaux : la source n'a pas pu être récupérée](../veille/2026-12/2026-12-03/clause-de-sauvegarde-en-travaux-la-source-n-a-pas-pu-etre-re.md) <sub>· Exécution des marchés · 6.3/10</sub>
 
 ## Novembre 2026
 
