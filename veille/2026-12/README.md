@@ -2,7 +2,14 @@
 
 # Décembre 2026
 
-<sub>‹ [Novembre 2026](../2026-11/README.md) · 4 éditions · 2 actus</sub>
+<sub>‹ [Novembre 2026](../2026-11/README.md) · 5 éditions · 6 actus</sub>
+
+## [Samedi 5 décembre 2026](2026-12-05.md)
+
+- [Décret sur la transmission des montants remboursés pour l'assiette L. 138-11](2026-12-05/decret-sur-la-transmission-des-montants-rembourses-pour-l-as.md) <sub>· `Budget` · Santé & protection sociale · **Toutes les caisses** · Journal officiel (Légifrance) · 9/10</sub>
+- [Notation du prix : la règle de trois n'est pas à appliquer automatiquement](2026-12-05/notation-du-prix-la-regle-de-trois-n-est-pas-a-appliquer-aut.md) <sub>· `Achats` · Procédures · **Utile CPAM** · Landot & associés · 8/10</sub>
+- [Contenu source inaccessible : aucune information juridique exploitable](2026-12-05/contenu-source-inaccessible-aucune-information-juridique-exp.md) <sub>· `Travaux & maintenance` · Exécution des marchés · Éditions WEKA · 6.3/10</sub>
+- [CCAG travaux 2021 : l'article sur les délais du titulaire n'est pas exploitable (source vide)](2026-12-05/ccag-travaux-2021-l-article-sur-les-delais-du-titulaire-n-es.md) <sub>· `Travaux & maintenance` · Travaux & maintenance · Hassan KOHEN · 6.3/10</sub>
 
 ## [Vendredi 4 décembre 2026](2026-12-04.md)
 

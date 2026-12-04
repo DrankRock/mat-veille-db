@@ -2,12 +2,13 @@
 
 # Achats
 
-<sub>60 actus · priorité haute</sub>
+<sub>61 actus · priorité haute</sub>
 
 > Passation et stratégie d'achat de la caisse : procédures, seuils, mutualisation avec l'Ucanss, l'UGAP ou les caisses de la région, clauses sociales et environnementales, relation fournisseurs.
 
 ## Décembre 2026
 
+- **sam. 5 déc.** · [Notation du prix : la règle de trois n'est pas à appliquer automatiquement](../veille/2026-12/2026-12-05/notation-du-prix-la-regle-de-trois-n-est-pas-a-appliquer-aut.md) <sub>· Procédures · **Utile CPAM** · 8/10</sub>
 - **jeu. 3 déc.** · [Facturation électronique : facultative d'abord dans le PLF 2027, selon Medias24](../veille/2026-12/2026-12-03/facturation-electronique-facultative-d-abord-dans-le-plf-202.md) <sub>· Facturation & paiement · **Toutes les caisses** · 7.8/10</sub>
 - **jeu. 3 déc.** · [Clause de sauvegarde en travaux : la source n'a pas pu être récupérée](../veille/2026-12/2026-12-03/clause-de-sauvegarde-en-travaux-la-source-n-a-pas-pu-etre-re.md) <sub>· Exécution des marchés · 6.3/10</sub>
 

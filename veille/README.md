@@ -2,12 +2,13 @@
 
 # Toutes les éditions
 
-<sub>54 éditions · 106 actus depuis le 28 septembre 2026</sub>
+<sub>55 éditions · 110 actus depuis le 28 septembre 2026</sub>
 
 ## [Décembre 2026](2026-12/README.md)
 
 | Jour | Actus | À la une |
 | --- | --- | --- |
+| [sam. 5 déc.](2026-12/2026-12-05.md) | 4 | [Décret sur la transmission des montants remboursés pour l'assiette L. 138-11](2026-12/2026-12-05/decret-sur-la-transmission-des-montants-rembourses-pour-l-as.md) |
 | [ven. 4 déc.](2026-12/2026-12-04.md) | — | <sub>Rien de nouveau</sub> |
 | [jeu. 3 déc.](2026-12/2026-12-03.md) | 2 | [Facturation électronique : facultative d'abord dans le PLF 2027, selon Medias24](2026-12/2026-12-03/facturation-electronique-facultative-d-abord-dans-le-plf-202.md) |
 | [mer. 2 déc.](2026-12/2026-12-02.md) | — | <sub>Rien de nouveau</sub> |
