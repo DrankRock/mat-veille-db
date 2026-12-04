@@ -2,7 +2,11 @@
 
 # Décembre 2026
 
-<sub>‹ [Novembre 2026](../2026-11/README.md) · 3 éditions · 2 actus</sub>
+<sub>‹ [Novembre 2026](../2026-11/README.md) · 4 éditions · 2 actus</sub>
+
+## [Vendredi 4 décembre 2026](2026-12-04.md)
+
+<sub>Rien de nouveau ce soir.</sub>
 
 ## [Jeudi 3 décembre 2026](2026-12-03.md)
 
