@@ -2,7 +2,11 @@
 
 # Décembre 2026
 
-<sub>‹ [Novembre 2026](../2026-11/README.md) · 5 éditions · 6 actus</sub>
+<sub>‹ [Novembre 2026](../2026-11/README.md) · 6 éditions · 7 actus</sub>
+
+## [Dimanche 6 décembre 2026](2026-12-06.md)
+
+- [Erreur dans la DPGF d'un marché de travaux : article non récupéré, pas de veille possible](2026-12-06/erreur-dans-la-dpgf-d-un-marche-de-travaux-article-non-recup.md) <sub>· `Travaux & maintenance` `Achats` · Exécution des marchés · **Utile CPAM** · Hassan KOHEN · 7.3/10</sub>
 
 ## [Samedi 5 décembre 2026](2026-12-05.md)
 
