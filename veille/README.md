@@ -2,12 +2,13 @@
 
 # Toutes les éditions
 
-<sub>56 éditions · 111 actus depuis le 28 septembre 2026</sub>
+<sub>57 éditions · 112 actus depuis le 28 septembre 2026</sub>
 
 ## [Décembre 2026](2026-12/README.md)
 
 | Jour | Actus | À la une |
 | --- | --- | --- |
+| [lun. 7 déc.](2026-12/2026-12-07.md) | 1 | [Économie circulaire : un projet européen de pondérations plancher à 30 % en achat public](2026-12/2026-12-07/economie-circulaire-un-projet-europeen-de-ponderations-planc.md) |
 | [dim. 6 déc.](2026-12/2026-12-06.md) | 1 | [Erreur dans la DPGF d'un marché de travaux : article non récupéré, pas de veille possible](2026-12/2026-12-06/erreur-dans-la-dpgf-d-un-marche-de-travaux-article-non-recup.md) |
 | [sam. 5 déc.](2026-12/2026-12-05.md) | 4 | [Décret sur la transmission des montants remboursés pour l'assiette L. 138-11](2026-12/2026-12-05/decret-sur-la-transmission-des-montants-rembourses-pour-l-as.md) |
 | [ven. 4 déc.](2026-12/2026-12-04.md) | — | <sub>Rien de nouveau</sub> |

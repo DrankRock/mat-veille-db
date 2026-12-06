@@ -2,7 +2,11 @@
 
 # Décembre 2026
 
-<sub>‹ [Novembre 2026](../2026-11/README.md) · 6 éditions · 7 actus</sub>
+<sub>‹ [Novembre 2026](../2026-11/README.md) · 7 éditions · 8 actus</sub>
+
+## [Lundi 7 décembre 2026](2026-12-07.md)
+
+- [Économie circulaire : un projet européen de pondérations plancher à 30 % en achat public](2026-12-07/economie-circulaire-un-projet-europeen-de-ponderations-planc.md) <sub>· `Achats` · Europe · Agorapublix · 6.3/10</sub>
 
 ## [Dimanche 6 décembre 2026](2026-12-06.md)
 

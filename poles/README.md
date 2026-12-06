@@ -4,7 +4,7 @@
 
 | Pôle | Actus | Dernière |
 | --- | --- | --- |
-| [Achats](achats.md) | 62 | dim. 6 déc. · [Erreur dans la DPGF d'un marché de travaux : article non récupéré, pas de veille possible](../veille/2026-12/2026-12-06/erreur-dans-la-dpgf-d-un-marche-de-travaux-article-non-recup.md) |
+| [Achats](achats.md) | 63 | lun. 7 déc. · [Économie circulaire : un projet européen de pondérations plancher à 30 % en achat public](../veille/2026-12/2026-12-07/economie-circulaire-un-projet-europeen-de-ponderations-planc.md) |
 | [Budget](budget.md) | 28 | sam. 5 déc. · [Décret sur la transmission des montants remboursés pour l'assiette L. 138-11](../veille/2026-12/2026-12-05/decret-sur-la-transmission-des-montants-rembourses-pour-l-as.md) |
 | [Patrimoine](patrimoine.md) | 9 | lun. 30 nov. · [L’Ucanss consacre une semaine aux transitions écologique, énergétique et numérique](../veille/2026-11/2026-11-30/l-ucanss-consacre-une-semaine-aux-transitions-ecologique-ene.md) |
 | [Travaux & maintenance](travaux.md) | 22 | dim. 6 déc. · [Erreur dans la DPGF d'un marché de travaux : article non récupéré, pas de veille possible](../veille/2026-12/2026-12-06/erreur-dans-la-dpgf-d-un-marche-de-travaux-article-non-recup.md) |
