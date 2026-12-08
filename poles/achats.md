@@ -2,12 +2,13 @@
 
 # Achats
 
-<sub>63 actus · priorité haute</sub>
+<sub>64 actus · priorité haute</sub>
 
 > Passation et stratégie d'achat de la caisse : procédures, seuils, mutualisation avec l'Ucanss, l'UGAP ou les caisses de la région, clauses sociales et environnementales, relation fournisseurs.
 
 ## Décembre 2026
 
+- **mar. 8 déc.** · [Facture électronique : un agriculteur « phobe de l'administratif » la juge simple](../veille/2026-12/2026-12-08/facture-electronique-un-agriculteur-phobe-de-l-administratif.md) <sub>· Facturation & paiement · **Utile CPAM** · 6.3/10</sub>
 - **lun. 7 déc.** · [Économie circulaire : un projet européen de pondérations plancher à 30 % en achat public](../veille/2026-12/2026-12-07/economie-circulaire-un-projet-europeen-de-ponderations-planc.md) <sub>· Europe · 6.3/10</sub>
 - **dim. 6 déc.** · [Erreur dans la DPGF d'un marché de travaux : article non récupéré, pas de veille possible](../veille/2026-12/2026-12-06/erreur-dans-la-dpgf-d-un-marche-de-travaux-article-non-recup.md) <sub>· Exécution des marchés · **Utile CPAM** · 7.3/10</sub>
 - **sam. 5 déc.** · [Notation du prix : la règle de trois n'est pas à appliquer automatiquement](../veille/2026-12/2026-12-05/notation-du-prix-la-regle-de-trois-n-est-pas-a-appliquer-aut.md) <sub>· Procédures · **Utile CPAM** · 8/10</sub>

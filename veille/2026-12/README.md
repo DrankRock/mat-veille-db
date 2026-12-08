@@ -2,7 +2,11 @@
 
 # Décembre 2026
 
-<sub>‹ [Novembre 2026](../2026-11/README.md) · 7 éditions · 8 actus</sub>
+<sub>‹ [Novembre 2026](../2026-11/README.md) · 8 éditions · 9 actus</sub>
+
+## [Mardi 8 décembre 2026](2026-12-08.md)
+
+- [Facture électronique : un agriculteur « phobe de l'administratif » la juge simple](2026-12-08/facture-electronique-un-agriculteur-phobe-de-l-administratif.md) <sub>· `Budget` `Achats` · Facturation & paiement · **Utile CPAM** · Les Echos · 6.3/10</sub>
 
 ## [Lundi 7 décembre 2026](2026-12-07.md)
 

@@ -2,12 +2,13 @@
 
 # Budget
 
-<sub>28 actus · priorité haute</sub>
+<sub>29 actus · priorité haute</sub>
 
 > Budget de gestion administrative de la caisse et sa comptabilité : LFSS, convention d'objectifs et de gestion, normes comptables des organismes de sécurité sociale (CNoCP), agence comptable, contrôle interne, certification des comptes, facturation électronique (Chorus Pro), délais de paiement, révision des prix.
 
 ## Décembre 2026
 
+- **mar. 8 déc.** · [Facture électronique : un agriculteur « phobe de l'administratif » la juge simple](../veille/2026-12/2026-12-08/facture-electronique-un-agriculteur-phobe-de-l-administratif.md) <sub>· Facturation & paiement · **Utile CPAM** · 6.3/10</sub>
 - **sam. 5 déc.** · [Décret sur la transmission des montants remboursés pour l'assiette L. 138-11](../veille/2026-12/2026-12-05/decret-sur-la-transmission-des-montants-rembourses-pour-l-as.md) <sub>· Santé & protection sociale · **Toutes les caisses** · 9/10</sub>
 - **jeu. 3 déc.** · [Facturation électronique : facultative d'abord dans le PLF 2027, selon Medias24](../veille/2026-12/2026-12-03/facturation-electronique-facultative-d-abord-dans-le-plf-202.md) <sub>· Facturation & paiement · **Toutes les caisses** · 7.8/10</sub>
 
