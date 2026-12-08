@@ -2,9 +2,13 @@
 
 # Droit (perso)
 
-<sub>15 actus · priorité perso</sub>
+<sub>16 actus · priorité perso</sub>
 
 > Droit public et jurisprudence sans effet pratique direct pour un pôle : intérêt personnel de la lectrice.
+
+## Décembre 2026
+
+- **mer. 9 déc.** · [Délai de validité de l'offre dépassé : peut-on encore le proroger avant notification ?](../veille/2026-12/2026-12-09/delai-de-validite-de-l-offre-depasse-peut-on-encore-le-proro.md) <sub>· Procédures · **Utile CPAM** · 8/10</sub>
 
 ## Novembre 2026
 

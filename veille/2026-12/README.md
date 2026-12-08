@@ -2,7 +2,11 @@
 
 # Décembre 2026
 
-<sub>‹ [Novembre 2026](../2026-11/README.md) · 8 éditions · 9 actus</sub>
+<sub>‹ [Novembre 2026](../2026-11/README.md) · 9 éditions · 10 actus</sub>
+
+## [Mercredi 9 décembre 2026](2026-12-09.md)
+
+- [Délai de validité de l'offre dépassé : peut-on encore le proroger avant notification ?](2026-12-09/delai-de-validite-de-l-offre-depasse-peut-on-encore-le-proro.md) <sub>· `Achats` `Droit (perso)` · Procédures · **Utile CPAM** · Legibase Commande publique · 8/10</sub>
 
 ## [Mardi 8 décembre 2026](2026-12-08.md)
 
