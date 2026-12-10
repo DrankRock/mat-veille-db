@@ -1,6 +1,6 @@
 # Mat-Veille
 
-<sub>Veille commande publique · CPAM de l'Isère · mise à jour le 10 décembre 2026 à 02:46</sub>
+<sub>Veille commande publique · CPAM de l'Isère · mise à jour le 11 décembre 2026 à 00:00</sub>
 
 ## [Jeudi 10 décembre 2026](veille/2026-12/2026-12-10.md)
 
