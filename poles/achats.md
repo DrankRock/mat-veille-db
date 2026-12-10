@@ -2,12 +2,14 @@
 
 # Achats
 
-<sub>65 actus · priorité haute</sub>
+<sub>67 actus · priorité haute</sub>
 
 > Passation et stratégie d'achat de la caisse : procédures, seuils, mutualisation avec l'Ucanss, l'UGAP ou les caisses de la région, clauses sociales et environnementales, relation fournisseurs.
 
 ## Décembre 2026
 
+- **jeu. 10 déc.** · [Seuils de passation 2027 : un avis annoncé, contenu non consultable](../veille/2026-12/2026-12-10/seuils-de-passation-2027-un-avis-annonce-contenu-non-consult.md) <sub>· Procédures · **Toutes les caisses** · 8.8/10</sub>
+- **jeu. 10 déc.** · [Source inexploitable : page de consentement aux cookies au lieu de l'article sur la sous-traitance](../veille/2026-12/2026-12-10/source-inexploitable-page-de-consentement-aux-cookies-au-lie.md) <sub>· Exécution des marchés · 6.3/10</sub>
 - **mer. 9 déc.** · [Délai de validité de l'offre dépassé : peut-on encore le proroger avant notification ?](../veille/2026-12/2026-12-09/delai-de-validite-de-l-offre-depasse-peut-on-encore-le-proro.md) <sub>· Procédures · **Utile CPAM** · 8/10</sub>
 - **mar. 8 déc.** · [Facture électronique : un agriculteur « phobe de l'administratif » la juge simple](../veille/2026-12/2026-12-08/facture-electronique-un-agriculteur-phobe-de-l-administratif.md) <sub>· Facturation & paiement · **Utile CPAM** · 6.3/10</sub>
 - **lun. 7 déc.** · [Économie circulaire : un projet européen de pondérations plancher à 30 % en achat public](../veille/2026-12/2026-12-07/economie-circulaire-un-projet-europeen-de-ponderations-planc.md) <sub>· Europe · 6.3/10</sub>

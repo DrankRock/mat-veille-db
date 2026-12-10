@@ -2,9 +2,13 @@
 
 # EM2I
 
-<sub>4 actus · priorité haute</sub>
+<sub>5 actus · priorité haute</sub>
 
 > Réception et suivi des commandes : bons de commande, réception des fournitures et des prestations (service fait), fournitures et services (outils GEMAT et GE-Économat, noms à confirmer), imprimés destinés aux professionnels de santé (formulaires Cerfa, arrêt de travail sécurisé, commande via amelipro, dématérialisation) et suivi de leur consommation, qui peut servir à repérer des volumes anormaux et à cibler des contrôles.
+
+## Décembre 2026
+
+- **jeu. 10 déc.** · [Faux avis d'arrêt de travail : trois vérifications pour repérer un formulaire falsifié](../veille/2026-12/2026-12-10/faux-avis-d-arret-de-travail-trois-verifications-pour-repere.md) <sub>· Fournitures & imprimés · **CPAM de l'Isère** · 10.3/10</sub>
 
 ## Octobre 2026
 

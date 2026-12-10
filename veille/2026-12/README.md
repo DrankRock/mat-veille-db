@@ -2,7 +2,13 @@
 
 # Décembre 2026
 
-<sub>‹ [Novembre 2026](../2026-11/README.md) · 9 éditions · 10 actus</sub>
+<sub>‹ [Novembre 2026](../2026-11/README.md) · 10 éditions · 13 actus</sub>
+
+## [Jeudi 10 décembre 2026](2026-12-10.md)
+
+- [Faux avis d'arrêt de travail : trois vérifications pour repérer un formulaire falsifié](2026-12-10/faux-avis-d-arret-de-travail-trois-verifications-pour-repere.md) <sub>· `EM2I` · Fournitures & imprimés · **CPAM de l'Isère** · ameli.fr Médecins (Isère) · 10.3/10</sub>
+- [Seuils de passation 2027 : un avis annoncé, contenu non consultable](2026-12-10/seuils-de-passation-2027-un-avis-annonce-contenu-non-consult.md) <sub>· `Achats` · Procédures · **Toutes les caisses** · Éditions WEKA · 8.8/10</sub>
+- [Source inexploitable : page de consentement aux cookies au lieu de l'article sur la sous-traitance](2026-12-10/source-inexploitable-page-de-consentement-aux-cookies-au-lie.md) <sub>· `Achats` `Budget` · Exécution des marchés · Hassan KOHEN · 6.3/10</sub>
 
 ## [Mercredi 9 décembre 2026](2026-12-09.md)
 
