@@ -2,7 +2,15 @@
 
 # Décembre 2026
 
-<sub>‹ [Novembre 2026](../2026-11/README.md) · 10 éditions · 13 actus</sub>
+<sub>‹ [Novembre 2026](../2026-11/README.md) · 11 éditions · 18 actus</sub>
+
+## [Samedi 12 décembre 2026](2026-12-12.md)
+
+- [NIS 2 : accord en CMP sur la transposition, nouvelles obligations pour les collectivités](2026-12-12/nis-2-accord-en-cmp-sur-la-transposition-nouvelles-obligatio.md) <sub>· `Achats` `Droit (perso)` · Dématérialisation · La Gazette des Communes (commande publique) · 7/10</sub>
+- [Décret BACS : la prime GTB survivrait au tri des fiches CEE (texte non consultable)](2026-12-12/decret-bacs-la-prime-gtb-survivrait-au-tri-des-fiches-cee-te.md) <sub>· `Patrimoine` · Immobilier & énergie · **Toutes les caisses** · Batipresse · 6.8/10</sub>
+- [Recours devant le mauvais juge : la signature du marché pourrait être suspendue](2026-12-12/recours-devant-le-mauvais-juge-la-signature-du-marche-pourra.md) <sub>· `Achats` `Droit (perso)` · Jurisprudence · Juriguide · 6.3/10</sub>
+- [Marchés des CCAS : une simplification annoncée, mais le contenu de la source est inaccessible](2026-12-12/marches-des-ccas-une-simplification-annoncee-mais-le-contenu.md) <sub>· `Achats` · Procédures · Éditions WEKA · 6.3/10</sub>
+- [Réserves non levées après un an : dix ans pour agir contre les constructeurs (Cass.)](2026-12-12/reserves-non-levees-apres-un-an-dix-ans-pour-agir-contre-les.md) <sub>· `Travaux & maintenance` · Travaux & maintenance · **Utile CPAM** · Reda KOHEN · 6.3/10</sub>
 
 ## [Jeudi 10 décembre 2026](2026-12-10.md)
 

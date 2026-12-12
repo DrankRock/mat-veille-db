@@ -2,9 +2,13 @@
 
 # Patrimoine
 
-<sub>9 actus · priorité haute</sub>
+<sub>10 actus · priorité haute</sub>
 
 > Gestion du parc immobilier de la caisse : schéma directeur immobilier, acquisitions, cessions, baux, réduction des surfaces, décret tertiaire et OPERAT, décret BACS, accessibilité, énergie des bâtiments.
+
+## Décembre 2026
+
+- **sam. 12 déc.** · [Décret BACS : la prime GTB survivrait au tri des fiches CEE (texte non consultable)](../veille/2026-12/2026-12-12/decret-bacs-la-prime-gtb-survivrait-au-tri-des-fiches-cee-te.md) <sub>· Immobilier & énergie · **Toutes les caisses** · 6.8/10</sub>
 
 ## Novembre 2026
 

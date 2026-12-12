@@ -2,12 +2,13 @@
 
 # Travaux & maintenance
 
-<sub>22 actus · priorité haute</sub>
+<sub>23 actus · priorité haute</sub>
 
 > Marchés de travaux et de maintenance des bâtiments, suivis avec la direction : CCAG travaux, réception des travaux, garanties, maintenance multitechnique, contrôles réglementaires, sécurité incendie, amiante, indices BT.
 
 ## Décembre 2026
 
+- **sam. 12 déc.** · [Réserves non levées après un an : dix ans pour agir contre les constructeurs (Cass.)](../veille/2026-12/2026-12-12/reserves-non-levees-apres-un-an-dix-ans-pour-agir-contre-les.md) <sub>· Travaux & maintenance · **Utile CPAM** · 6.3/10</sub>
 - **dim. 6 déc.** · [Erreur dans la DPGF d'un marché de travaux : article non récupéré, pas de veille possible](../veille/2026-12/2026-12-06/erreur-dans-la-dpgf-d-un-marche-de-travaux-article-non-recup.md) <sub>· Exécution des marchés · **Utile CPAM** · 7.3/10</sub>
 - **sam. 5 déc.** · [Contenu source inaccessible : aucune information juridique exploitable](../veille/2026-12/2026-12-05/contenu-source-inaccessible-aucune-information-juridique-exp.md) <sub>· Exécution des marchés · 6.3/10</sub>
 - **sam. 5 déc.** · [CCAG travaux 2021 : l'article sur les délais du titulaire n'est pas exploitable (source vide)](../veille/2026-12/2026-12-05/ccag-travaux-2021-l-article-sur-les-delais-du-titulaire-n-es.md) <sub>· Travaux & maintenance · 6.3/10</sub>

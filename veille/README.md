@@ -2,12 +2,13 @@
 
 # Toutes les éditions
 
-<sub>60 éditions · 117 actus depuis le 28 septembre 2026</sub>
+<sub>61 éditions · 122 actus depuis le 28 septembre 2026</sub>
 
 ## [Décembre 2026](2026-12/README.md)
 
 | Jour | Actus | À la une |
 | --- | --- | --- |
+| [sam. 12 déc.](2026-12/2026-12-12.md) | 5 | [NIS 2 : accord en CMP sur la transposition, nouvelles obligations pour les collectivités](2026-12/2026-12-12/nis-2-accord-en-cmp-sur-la-transposition-nouvelles-obligatio.md) |
 | [jeu. 10 déc.](2026-12/2026-12-10.md) | 3 | [Faux avis d'arrêt de travail : trois vérifications pour repérer un formulaire falsifié](2026-12/2026-12-10/faux-avis-d-arret-de-travail-trois-verifications-pour-repere.md) |
 | [mer. 9 déc.](2026-12/2026-12-09.md) | 1 | [Délai de validité de l'offre dépassé : peut-on encore le proroger avant notification ?](2026-12/2026-12-09/delai-de-validite-de-l-offre-depasse-peut-on-encore-le-proro.md) |
 | [mar. 8 déc.](2026-12/2026-12-08.md) | 1 | [Facture électronique : un agriculteur « phobe de l'administratif » la juge simple](2026-12/2026-12-08/facture-electronique-un-agriculteur-phobe-de-l-administratif.md) |

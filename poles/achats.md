@@ -2,12 +2,15 @@
 
 # Achats
 
-<sub>67 actus · priorité haute</sub>
+<sub>70 actus · priorité haute</sub>
 
 > Passation et stratégie d'achat de la caisse : procédures, seuils, mutualisation avec l'Ucanss, l'UGAP ou les caisses de la région, clauses sociales et environnementales, relation fournisseurs.
 
 ## Décembre 2026
 
+- **sam. 12 déc.** · [NIS 2 : accord en CMP sur la transposition, nouvelles obligations pour les collectivités](../veille/2026-12/2026-12-12/nis-2-accord-en-cmp-sur-la-transposition-nouvelles-obligatio.md) <sub>· Dématérialisation · 7/10</sub>
+- **sam. 12 déc.** · [Recours devant le mauvais juge : la signature du marché pourrait être suspendue](../veille/2026-12/2026-12-12/recours-devant-le-mauvais-juge-la-signature-du-marche-pourra.md) <sub>· Jurisprudence · 6.3/10</sub>
+- **sam. 12 déc.** · [Marchés des CCAS : une simplification annoncée, mais le contenu de la source est inaccessible](../veille/2026-12/2026-12-12/marches-des-ccas-une-simplification-annoncee-mais-le-contenu.md) <sub>· Procédures · 6.3/10</sub>
 - **jeu. 10 déc.** · [Seuils de passation 2027 : un avis annoncé, contenu non consultable](../veille/2026-12/2026-12-10/seuils-de-passation-2027-un-avis-annonce-contenu-non-consult.md) <sub>· Procédures · **Toutes les caisses** · 8.8/10</sub>
 - **jeu. 10 déc.** · [Source inexploitable : page de consentement aux cookies au lieu de l'article sur la sous-traitance](../veille/2026-12/2026-12-10/source-inexploitable-page-de-consentement-aux-cookies-au-lie.md) <sub>· Exécution des marchés · 6.3/10</sub>
 - **mer. 9 déc.** · [Délai de validité de l'offre dépassé : peut-on encore le proroger avant notification ?](../veille/2026-12/2026-12-09/delai-de-validite-de-l-offre-depasse-peut-on-encore-le-proro.md) <sub>· Procédures · **Utile CPAM** · 8/10</sub>
