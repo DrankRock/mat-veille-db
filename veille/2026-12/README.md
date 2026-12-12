@@ -2,7 +2,11 @@
 
 # Décembre 2026
 
-<sub>‹ [Novembre 2026](../2026-11/README.md) · 11 éditions · 18 actus</sub>
+<sub>‹ [Novembre 2026](../2026-11/README.md) · 12 éditions · 19 actus</sub>
+
+## [Dimanche 13 décembre 2026](2026-12-13.md)
+
+- [Mobilier urbain : une convention d'occupation requalifiée en marché public](2026-12-13/mobilier-urbain-une-convention-d-occupation-requalifiee-en-m.md) <sub>· `Achats` `Droit (perso)` · Jurisprudence · La Gazette des Communes (commande publique) · 7/10</sub>
 
 ## [Samedi 12 décembre 2026](2026-12-12.md)
 
