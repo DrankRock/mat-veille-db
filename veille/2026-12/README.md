@@ -2,7 +2,13 @@
 
 # Décembre 2026
 
-<sub>‹ [Novembre 2026](../2026-11/README.md) · 12 éditions · 19 actus</sub>
+<sub>‹ [Novembre 2026](../2026-11/README.md) · 13 éditions · 22 actus</sub>
+
+## [Lundi 14 décembre 2026](2026-12-14.md)
+
+- [Urbanisme : deux mentions ajoutées au dossier de demande, une condition d'enquête publique](2026-12-14/urbanisme-deux-mentions-ajoutees-au-dossier-de-demande-une-c.md) <sub>· `Patrimoine` `Travaux & maintenance` · Immobilier & énergie · Journal officiel (Légifrance) · 7.5/10</sub>
+- [Marchés de prestations juridiques : un article de doctrine sur des « frontières mouvantes »](2026-12-14/marches-de-prestations-juridiques-un-article-de-doctrine-sur.md) <sub>· `Achats` `Droit (perso)` · Procédures · Landot & associés · 7/10</sub>
+- [CCAP citant un CCAG abrogé : la CAA de Lyon applique la version en vigueur](2026-12-14/ccap-citant-un-ccag-abroge-la-caa-de-lyon-applique-la-versio.md) <sub>· `Achats` `Travaux & maintenance` · Exécution des marchés · Agorapublix · 6.3/10</sub>
 
 ## [Dimanche 13 décembre 2026](2026-12-13.md)
 
