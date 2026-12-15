@@ -2,7 +2,12 @@
 
 # Décembre 2026
 
-<sub>‹ [Novembre 2026](../2026-11/README.md) · 13 éditions · 22 actus</sub>
+<sub>‹ [Novembre 2026](../2026-11/README.md) · 14 éditions · 24 actus</sub>
+
+## [Mardi 15 décembre 2026](2026-12-15.md)
+
+- [Retenue de garantie et liquidation judiciaire : le contenu source est inaccessible](2026-12-15/retenue-de-garantie-et-liquidation-judiciaire-le-contenu-sou.md) <sub>· `Travaux & maintenance` · Exécution des marchés · **Utile CPAM** · Reda KOHEN · 6.3/10</sub>
+- [Source inexploitable : page de cookies, pas l'article](2026-12-15/source-inexploitable-page-de-cookies-pas-l-article.md) <sub>· `Travaux & maintenance` · Travaux & maintenance · **Utile CPAM** · Hassan KOHEN · 6.3/10</sub>
 
 ## [Lundi 14 décembre 2026](2026-12-14.md)
 

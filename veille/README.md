@@ -2,12 +2,13 @@
 
 # Toutes les éditions
 
-<sub>63 éditions · 126 actus depuis le 28 septembre 2026</sub>
+<sub>64 éditions · 128 actus depuis le 28 septembre 2026</sub>
 
 ## [Décembre 2026](2026-12/README.md)
 
 | Jour | Actus | À la une |
 | --- | --- | --- |
+| [mar. 15 déc.](2026-12/2026-12-15.md) | 2 | [Retenue de garantie et liquidation judiciaire : le contenu source est inaccessible](2026-12/2026-12-15/retenue-de-garantie-et-liquidation-judiciaire-le-contenu-sou.md) |
 | [lun. 14 déc.](2026-12/2026-12-14.md) | 3 | [Urbanisme : deux mentions ajoutées au dossier de demande, une condition d'enquête publique](2026-12/2026-12-14/urbanisme-deux-mentions-ajoutees-au-dossier-de-demande-une-c.md) |
 | [dim. 13 déc.](2026-12/2026-12-13.md) | 1 | [Mobilier urbain : une convention d'occupation requalifiée en marché public](2026-12/2026-12-13/mobilier-urbain-une-convention-d-occupation-requalifiee-en-m.md) |
 | [sam. 12 déc.](2026-12/2026-12-12.md) | 5 | [NIS 2 : accord en CMP sur la transposition, nouvelles obligations pour les collectivités](2026-12/2026-12-12/nis-2-accord-en-cmp-sur-la-transposition-nouvelles-obligatio.md) |
