@@ -2,7 +2,11 @@
 
 # Décembre 2026
 
-<sub>‹ [Novembre 2026](../2026-11/README.md) · 14 éditions · 24 actus</sub>
+<sub>‹ [Novembre 2026](../2026-11/README.md) · 15 éditions · 24 actus</sub>
+
+## [Mercredi 16 décembre 2026](2026-12-16.md)
+
+<sub>Rien de nouveau ce soir.</sub>
 
 ## [Mardi 15 décembre 2026](2026-12-15.md)
 
