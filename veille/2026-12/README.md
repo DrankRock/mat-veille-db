@@ -2,7 +2,13 @@
 
 # Décembre 2026
 
-<sub>‹ [Novembre 2026](../2026-11/README.md) · 15 éditions · 24 actus</sub>
+<sub>‹ [Novembre 2026](../2026-11/README.md) · 16 éditions · 27 actus</sub>
+
+## [Jeudi 17 décembre 2026](2026-12-17.md)
+
+- [Achat durable : l'article du Moniteur sur l'Ugap n'a pas pu être récupéré](2026-12-17/achat-durable-l-article-du-moniteur-sur-l-ugap-n-a-pas-pu-et.md) <sub>· `Achats` · Achat durable · **Toutes les caisses** · Le Moniteur · 7.8/10</sub>
+- [Offres anormalement basses : le TUE précise l'étendue du contrôle de l'acheteur](2026-12-17/offres-anormalement-basses-le-tue-precise-l-etendue-du-contr.md) <sub>· `Achats` · Procédures · Landot & associés · 7/10</sub>
+- [Décret BACS : la France loin des 100 000 GTB visées pour 2030](2026-12-17/decret-bacs-la-france-loin-des-100-000-gtb-visees-pour-2030.md) <sub>· `Patrimoine` · Immobilier & énergie · **Toutes les caisses** · mesinfos · 6.8/10</sub>
 
 ## [Mercredi 16 décembre 2026](2026-12-16.md)
 

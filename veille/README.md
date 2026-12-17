@@ -2,12 +2,13 @@
 
 # Toutes les éditions
 
-<sub>65 éditions · 128 actus depuis le 28 septembre 2026</sub>
+<sub>66 éditions · 131 actus depuis le 28 septembre 2026</sub>
 
 ## [Décembre 2026](2026-12/README.md)
 
 | Jour | Actus | À la une |
 | --- | --- | --- |
+| [jeu. 17 déc.](2026-12/2026-12-17.md) | 3 | [Achat durable : l'article du Moniteur sur l'Ugap n'a pas pu être récupéré](2026-12/2026-12-17/achat-durable-l-article-du-moniteur-sur-l-ugap-n-a-pas-pu-et.md) |
 | [mer. 16 déc.](2026-12/2026-12-16.md) | — | <sub>Rien de nouveau</sub> |
 | [mar. 15 déc.](2026-12/2026-12-15.md) | 2 | [Retenue de garantie et liquidation judiciaire : le contenu source est inaccessible](2026-12/2026-12-15/retenue-de-garantie-et-liquidation-judiciaire-le-contenu-sou.md) |
 | [lun. 14 déc.](2026-12/2026-12-14.md) | 3 | [Urbanisme : deux mentions ajoutées au dossier de demande, une condition d'enquête publique](2026-12/2026-12-14/urbanisme-deux-mentions-ajoutees-au-dossier-de-demande-une-c.md) |

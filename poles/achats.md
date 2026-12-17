@@ -2,12 +2,14 @@
 
 # Achats
 
-<sub>73 actus · priorité haute</sub>
+<sub>75 actus · priorité haute</sub>
 
 > Passation et stratégie d'achat de la caisse : procédures, seuils, mutualisation avec l'Ucanss, l'UGAP ou les caisses de la région, clauses sociales et environnementales, relation fournisseurs.
 
 ## Décembre 2026
 
+- **jeu. 17 déc.** · [Achat durable : l'article du Moniteur sur l'Ugap n'a pas pu être récupéré](../veille/2026-12/2026-12-17/achat-durable-l-article-du-moniteur-sur-l-ugap-n-a-pas-pu-et.md) <sub>· Achat durable · **Toutes les caisses** · 7.8/10</sub>
+- **jeu. 17 déc.** · [Offres anormalement basses : le TUE précise l'étendue du contrôle de l'acheteur](../veille/2026-12/2026-12-17/offres-anormalement-basses-le-tue-precise-l-etendue-du-contr.md) <sub>· Procédures · 7/10</sub>
 - **lun. 14 déc.** · [Marchés de prestations juridiques : un article de doctrine sur des « frontières mouvantes »](../veille/2026-12/2026-12-14/marches-de-prestations-juridiques-un-article-de-doctrine-sur.md) <sub>· Procédures · 7/10</sub>
 - **lun. 14 déc.** · [CCAP citant un CCAG abrogé : la CAA de Lyon applique la version en vigueur](../veille/2026-12/2026-12-14/ccap-citant-un-ccag-abroge-la-caa-de-lyon-applique-la-versio.md) <sub>· Exécution des marchés · 6.3/10</sub>
 - **dim. 13 déc.** · [Mobilier urbain : une convention d'occupation requalifiée en marché public](../veille/2026-12/2026-12-13/mobilier-urbain-une-convention-d-occupation-requalifiee-en-m.md) <sub>· Jurisprudence · 7/10</sub>
