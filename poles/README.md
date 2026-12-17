@@ -4,7 +4,7 @@
 
 | Pôle | Actus | Dernière |
 | --- | --- | --- |
-| [Achats](achats.md) | 75 | jeu. 17 déc. · [Achat durable : l'article du Moniteur sur l'Ugap n'a pas pu être récupéré](../veille/2026-12/2026-12-17/achat-durable-l-article-du-moniteur-sur-l-ugap-n-a-pas-pu-et.md) |
+| [Achats](achats.md) | 78 | ven. 18 déc. · [Ratification de l'accord de passation conjointe du marché de la plateforme MACF](../veille/2026-12/2026-12-18/ratification-de-l-accord-de-passation-conjointe-du-marche-de.md) |
 | [Budget](budget.md) | 30 | jeu. 10 déc. · [Source inexploitable : page de consentement aux cookies au lieu de l'article sur la sous-traitance](../veille/2026-12/2026-12-10/source-inexploitable-page-de-consentement-aux-cookies-au-lie.md) |
 | [Patrimoine](patrimoine.md) | 12 | jeu. 17 déc. · [Décret BACS : la France loin des 100 000 GTB visées pour 2030](../veille/2026-12/2026-12-17/decret-bacs-la-france-loin-des-100-000-gtb-visees-pour-2030.md) |
 | [Travaux & maintenance](travaux.md) | 27 | mar. 15 déc. · [Retenue de garantie et liquidation judiciaire : le contenu source est inaccessible](../veille/2026-12/2026-12-15/retenue-de-garantie-et-liquidation-judiciaire-le-contenu-sou.md) |

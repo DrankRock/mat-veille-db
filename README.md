@@ -1,28 +1,28 @@
 # Mat-Veille
 
-<sub>Veille commande publique · CPAM de l'Isère · mise à jour le 17 décembre 2026 à 01:12</sub>
+<sub>Veille commande publique · CPAM de l'Isère · mise à jour le 18 décembre 2026 à 00:13</sub>
 
-## [Jeudi 17 décembre 2026](veille/2026-12/2026-12-17.md)
+## [Vendredi 18 décembre 2026](veille/2026-12/2026-12-18.md)
 
-<sub>Dernière édition · 3 actus sur 63 contenus examinés</sub>
+<sub>Dernière édition · 3 actus sur 57 contenus examinés</sub>
 
-### [Achat durable : l'article du Moniteur sur l'Ugap n'a pas pu être récupéré](veille/2026-12/2026-12-17/achat-durable-l-article-du-moniteur-sur-l-ugap-n-a-pas-pu-et.md)
+### [Ratification de l'accord de passation conjointe du marché de la plateforme MACF](veille/2026-12/2026-12-18/ratification-de-l-accord-de-passation-conjointe-du-marche-de.md)
 
-<sub>`Achats` · Achat durable · **Toutes les caisses** · Le Moniteur · 7.8/10</sub>
+<sub>`Achats` · Europe · Journal officiel (Légifrance) · 7.5/10</sub>
 
-Le texte fourni est une page de consentement aux cookies de Google, pas l'article. Seul le titre d'origine est exploitable, aucun contenu sur les marchés « environnement » de l'Ugap.
+Une loi autorise la ratification d'un accord signé à Bruxelles pour acheter en commun une plateforme centrale commune liée au mécanisme d'ajustement carbone aux frontières (MACF).
 
-### [Offres anormalement basses : le TUE précise l'étendue du contrôle de l'acheteur](veille/2026-12/2026-12-17/offres-anormalement-basses-le-tue-precise-l-etendue-du-contr.md)
+### [Passe Marché : un dossier numérique, pas encore un vrai passeport de données](veille/2026-12/2026-12-18/passe-marche-un-dossier-numerique-pas-encore-un-vrai-passepo.md)
 
-<sub>`Achats` · Procédures · Landot & associés · 7/10</sub>
+<sub>`Achats` · Dématérialisation · Association des Acheteurs Publics · 7/10</sub>
 
-Le Tribunal de l'Union européenne juge que l'acheteur n'a pas à examiner en détail toutes les offres : un doute raisonnable suffit à déclencher la vérification. Il précise aussi ce qu'il doit expliquer au candidat évincé.
+L'édito de l'AAP interroge le projet Passe Marché : il récupère automatiquement des justificatifs, mais l'acheteur reçoit surtout des fichiers PDF à examiner. La règle sur les motifs d'exclusion reste inchangée.
 
-### [Décret BACS : la France loin des 100 000 GTB visées pour 2030](veille/2026-12/2026-12-17/decret-bacs-la-france-loin-des-100-000-gtb-visees-pour-2030.md)
+### [Bilan 2026 du contentieux des marchés publics : texte source inaccessible](veille/2026-12/2026-12-18/bilan-2026-du-contentieux-des-marches-publics-texte-source-i.md)
 
-<sub>`Patrimoine` · Immobilier & énergie · **Toutes les caisses** · mesinfos · 6.8/10</sub>
+<sub>`Achats` · Jurisprudence · Nausica Avocats · 6.3/10</sub>
 
-Le titre d'un article signale un écart entre les GTB installées et la cible de 2030. Le corps de l'article n'est pas disponible dans la source transmise.
+La page récupérée n'est qu'un écran de consentement aux cookies de Google : aucun contenu juridique exploitable n'a pu être récupéré. Aucun point de veille ne peut être tiré de cette source en l'état.
 
 ## À lire dans la bibliothèque
 
@@ -42,16 +42,16 @@ Le marché public est un contrat par lequel une personne publique achète des tr
 
 | Jour | Actus | À la une |
 | --- | --- | --- |
+| [jeu. 17 déc.](veille/2026-12/2026-12-17.md) | 3 | [Achat durable : l'article du Moniteur sur l'Ugap n'a pas pu être récupéré](veille/2026-12/2026-12-17/achat-durable-l-article-du-moniteur-sur-l-ugap-n-a-pas-pu-et.md) |
 | [mer. 16 déc.](veille/2026-12/2026-12-16.md) | — | <sub>Rien de nouveau</sub> |
 | [mar. 15 déc.](veille/2026-12/2026-12-15.md) | 2 | [Retenue de garantie et liquidation judiciaire : le contenu source est inaccessible](veille/2026-12/2026-12-15/retenue-de-garantie-et-liquidation-judiciaire-le-contenu-sou.md) |
 | [lun. 14 déc.](veille/2026-12/2026-12-14.md) | 3 | [Urbanisme : deux mentions ajoutées au dossier de demande, une condition d'enquête publique](veille/2026-12/2026-12-14/urbanisme-deux-mentions-ajoutees-au-dossier-de-demande-une-c.md) |
 | [dim. 13 déc.](veille/2026-12/2026-12-13.md) | 1 | [Mobilier urbain : une convention d'occupation requalifiée en marché public](veille/2026-12/2026-12-13/mobilier-urbain-une-convention-d-occupation-requalifiee-en-m.md) |
 | [sam. 12 déc.](veille/2026-12/2026-12-12.md) | 5 | [NIS 2 : accord en CMP sur la transposition, nouvelles obligations pour les collectivités](veille/2026-12/2026-12-12/nis-2-accord-en-cmp-sur-la-transposition-nouvelles-obligatio.md) |
 | [jeu. 10 déc.](veille/2026-12/2026-12-10.md) | 3 | [Faux avis d'arrêt de travail : trois vérifications pour repérer un formulaire falsifié](veille/2026-12/2026-12-10/faux-avis-d-arret-de-travail-trois-verifications-pour-repere.md) |
-| [mer. 9 déc.](veille/2026-12/2026-12-09.md) | 1 | [Délai de validité de l'offre dépassé : peut-on encore le proroger avant notification ?](veille/2026-12/2026-12-09/delai-de-validite-de-l-offre-depasse-peut-on-encore-le-proro.md) |
 
 ## Parcourir
 
-- **[Toutes les éditions](veille/README.md)** · 66 éditions, 131 actus, rangées par mois
-- **[Par pôle](poles/README.md)** · [Achats](poles/achats.md) (75) · [Budget](poles/budget.md) (30) · [Patrimoine](poles/patrimoine.md) (12) · [Travaux & maintenance](poles/travaux.md) (27) · [EM2I](poles/em2i.md) (5) · [Droit (perso)](poles/droit.md) (20)
+- **[Toutes les éditions](veille/README.md)** · 67 éditions, 134 actus, rangées par mois
+- **[Par pôle](poles/README.md)** · [Achats](poles/achats.md) (78) · [Budget](poles/budget.md) (30) · [Patrimoine](poles/patrimoine.md) (12) · [Travaux & maintenance](poles/travaux.md) (27) · [EM2I](poles/em2i.md) (5) · [Droit (perso)](poles/droit.md) (20)
 - **[Bibliothèque](bibliotheque/README.md)** · [49 études de cas](bibliotheque/etudes-de-cas/README.md) · [1 fiche](bibliotheque/fiches/README.md) · [0 article](bibliotheque/articles/README.md)

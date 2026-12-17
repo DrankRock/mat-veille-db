@@ -2,7 +2,13 @@
 
 # Décembre 2026
 
-<sub>‹ [Novembre 2026](../2026-11/README.md) · 16 éditions · 27 actus</sub>
+<sub>‹ [Novembre 2026](../2026-11/README.md) · 17 éditions · 30 actus</sub>
+
+## [Vendredi 18 décembre 2026](2026-12-18.md)
+
+- [Ratification de l'accord de passation conjointe du marché de la plateforme MACF](2026-12-18/ratification-de-l-accord-de-passation-conjointe-du-marche-de.md) <sub>· `Achats` · Europe · Journal officiel (Légifrance) · 7.5/10</sub>
+- [Passe Marché : un dossier numérique, pas encore un vrai passeport de données](2026-12-18/passe-marche-un-dossier-numerique-pas-encore-un-vrai-passepo.md) <sub>· `Achats` · Dématérialisation · Association des Acheteurs Publics · 7/10</sub>
+- [Bilan 2026 du contentieux des marchés publics : texte source inaccessible](2026-12-18/bilan-2026-du-contentieux-des-marches-publics-texte-source-i.md) <sub>· `Achats` · Jurisprudence · Nausica Avocats · 6.3/10</sub>
 
 ## [Jeudi 17 décembre 2026](2026-12-17.md)
 
