@@ -2,12 +2,13 @@
 
 # Toutes les éditions
 
-<sub>69 éditions · 134 actus depuis le 28 septembre 2026</sub>
+<sub>70 éditions · 135 actus depuis le 28 septembre 2026</sub>
 
 ## [Décembre 2026](2026-12/README.md)
 
 | Jour | Actus | À la une |
 | --- | --- | --- |
+| [lun. 21 déc.](2026-12/2026-12-21.md) | 1 | [Corse : la commande publique routière pèche par sa programmation](2026-12/2026-12-21/corse-la-commande-publique-routiere-peche-par-sa-programmati.md) |
 | [dim. 20 déc.](2026-12/2026-12-20.md) | — | <sub>Rien de nouveau</sub> |
 | [sam. 19 déc.](2026-12/2026-12-19.md) | — | <sub>Rien de nouveau</sub> |
 | [ven. 18 déc.](2026-12/2026-12-18.md) | 3 | [Ratification de l'accord de passation conjointe du marché de la plateforme MACF](2026-12/2026-12-18/ratification-de-l-accord-de-passation-conjointe-du-marche-de.md) |

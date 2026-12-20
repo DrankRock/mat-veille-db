@@ -2,12 +2,13 @@
 
 # Achats
 
-<sub>78 actus · priorité haute</sub>
+<sub>79 actus · priorité haute</sub>
 
 > Passation et stratégie d'achat de la caisse : procédures, seuils, mutualisation avec l'Ucanss, l'UGAP ou les caisses de la région, clauses sociales et environnementales, relation fournisseurs.
 
 ## Décembre 2026
 
+- **lun. 21 déc.** · [Corse : la commande publique routière pèche par sa programmation](../veille/2026-12/2026-12-21/corse-la-commande-publique-routiere-peche-par-sa-programmati.md) <sub>· Procédures · 8.5/10</sub>
 - **ven. 18 déc.** · [Ratification de l'accord de passation conjointe du marché de la plateforme MACF](../veille/2026-12/2026-12-18/ratification-de-l-accord-de-passation-conjointe-du-marche-de.md) <sub>· Europe · 7.5/10</sub>
 - **ven. 18 déc.** · [Passe Marché : un dossier numérique, pas encore un vrai passeport de données](../veille/2026-12/2026-12-18/passe-marche-un-dossier-numerique-pas-encore-un-vrai-passepo.md) <sub>· Dématérialisation · 7/10</sub>
 - **ven. 18 déc.** · [Bilan 2026 du contentieux des marchés publics : texte source inaccessible](../veille/2026-12/2026-12-18/bilan-2026-du-contentieux-des-marches-publics-texte-source-i.md) <sub>· Jurisprudence · 6.3/10</sub>

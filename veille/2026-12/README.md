@@ -2,7 +2,11 @@
 
 # Décembre 2026
 
-<sub>‹ [Novembre 2026](../2026-11/README.md) · 19 éditions · 30 actus</sub>
+<sub>‹ [Novembre 2026](../2026-11/README.md) · 20 éditions · 31 actus</sub>
+
+## [Lundi 21 décembre 2026](2026-12-21.md)
+
+- [Corse : la commande publique routière pèche par sa programmation](2026-12-21/corse-la-commande-publique-routiere-peche-par-sa-programmati.md) <sub>· `Achats` · Procédures · Cour des comptes · 8.5/10</sub>
 
 ## [Dimanche 20 décembre 2026](2026-12-20.md)
 
