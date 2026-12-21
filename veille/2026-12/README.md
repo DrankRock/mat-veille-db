@@ -2,7 +2,11 @@
 
 # Décembre 2026
 
-<sub>‹ [Novembre 2026](../2026-11/README.md) · 20 éditions · 31 actus</sub>
+<sub>‹ [Novembre 2026](../2026-11/README.md) · 21 éditions · 32 actus</sub>
+
+## [Mardi 22 décembre 2026](2026-12-22.md)
+
+- [Retrait de travaux ou avenant en moins-value : indemnité — source non consultable](2026-12-22/retrait-de-travaux-ou-avenant-en-moins-value-indemnite-sourc.md) <sub>· `Travaux & maintenance` · Exécution des marchés · Hassan KOHEN · 6.3/10</sub>
 
 ## [Lundi 21 décembre 2026](2026-12-21.md)
 

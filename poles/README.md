@@ -7,7 +7,7 @@
 | [Achats](achats.md) | 79 | lun. 21 déc. · [Corse : la commande publique routière pèche par sa programmation](../veille/2026-12/2026-12-21/corse-la-commande-publique-routiere-peche-par-sa-programmati.md) |
 | [Budget](budget.md) | 30 | jeu. 10 déc. · [Source inexploitable : page de consentement aux cookies au lieu de l'article sur la sous-traitance](../veille/2026-12/2026-12-10/source-inexploitable-page-de-consentement-aux-cookies-au-lie.md) |
 | [Patrimoine](patrimoine.md) | 12 | jeu. 17 déc. · [Décret BACS : la France loin des 100 000 GTB visées pour 2030](../veille/2026-12/2026-12-17/decret-bacs-la-france-loin-des-100-000-gtb-visees-pour-2030.md) |
-| [Travaux & maintenance](travaux.md) | 27 | mar. 15 déc. · [Retenue de garantie et liquidation judiciaire : le contenu source est inaccessible](../veille/2026-12/2026-12-15/retenue-de-garantie-et-liquidation-judiciaire-le-contenu-sou.md) |
+| [Travaux & maintenance](travaux.md) | 28 | mar. 22 déc. · [Retrait de travaux ou avenant en moins-value : indemnité — source non consultable](../veille/2026-12/2026-12-22/retrait-de-travaux-ou-avenant-en-moins-value-indemnite-sourc.md) |
 | [EM2I](em2i.md) | 5 | jeu. 10 déc. · [Faux avis d'arrêt de travail : trois vérifications pour repérer un formulaire falsifié](../veille/2026-12/2026-12-10/faux-avis-d-arret-de-travail-trois-verifications-pour-repere.md) |
 | [Moyens généraux](moyens.md) | — | — |
 | [Droit (perso)](droit.md) | 20 | lun. 14 déc. · [Marchés de prestations juridiques : un article de doctrine sur des « frontières mouvantes »](../veille/2026-12/2026-12-14/marches-de-prestations-juridiques-un-article-de-doctrine-sur.md) |
