@@ -2,12 +2,16 @@
 
 # Achats
 
-<sub>79 actus · priorité haute</sub>
+<sub>83 actus · priorité haute</sub>
 
 > Passation et stratégie d'achat de la caisse : procédures, seuils, mutualisation avec l'Ucanss, l'UGAP ou les caisses de la région, clauses sociales et environnementales, relation fournisseurs.
 
 ## Décembre 2026
 
+- **mer. 23 déc.** · [Marchés publics : le CCGT de contrôle technique est abrogé](../veille/2026-12/2026-12-23/marches-publics-le-ccgt-de-controle-technique-est-abroge.md) <sub>· Travaux & maintenance · **Toutes les caisses** · 10/10</sub>
+- **mer. 23 déc.** · [Marchés de travaux : le dérapage prévisible du chantier compte dès l'estimation](../veille/2026-12/2026-12-23/marches-de-travaux-le-derapage-previsible-du-chantier-compte.md) <sub>· Procédures · **Toutes les caisses** · 9.5/10</sub>
+- **mer. 23 déc.** · [Facturation électronique : des députés demandent une tolérance en 2027](../veille/2026-12/2026-12-23/facturation-electronique-des-deputes-demandent-une-tolerance.md) <sub>· Facturation & paiement · **Toutes les caisses** · 7.8/10</sub>
+- **mer. 23 déc.** · [Centrale d'achat territoriale : une fiche pratique sur les conditions de réussite](../veille/2026-12/2026-12-23/centrale-d-achat-territoriale-une-fiche-pratique-sur-les-con.md) <sub>· Centrales d'achat · 7/10</sub>
 - **lun. 21 déc.** · [Corse : la commande publique routière pèche par sa programmation](../veille/2026-12/2026-12-21/corse-la-commande-publique-routiere-peche-par-sa-programmati.md) <sub>· Procédures · 8.5/10</sub>
 - **ven. 18 déc.** · [Ratification de l'accord de passation conjointe du marché de la plateforme MACF](../veille/2026-12/2026-12-18/ratification-de-l-accord-de-passation-conjointe-du-marche-de.md) <sub>· Europe · 7.5/10</sub>
 - **ven. 18 déc.** · [Passe Marché : un dossier numérique, pas encore un vrai passeport de données](../veille/2026-12/2026-12-18/passe-marche-un-dossier-numerique-pas-encore-un-vrai-passepo.md) <sub>· Dématérialisation · 7/10</sub>

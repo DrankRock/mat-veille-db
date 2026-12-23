@@ -2,7 +2,14 @@
 
 # Décembre 2026
 
-<sub>‹ [Novembre 2026](../2026-11/README.md) · 21 éditions · 32 actus</sub>
+<sub>‹ [Novembre 2026](../2026-11/README.md) · 22 éditions · 36 actus</sub>
+
+## [Mercredi 23 décembre 2026](2026-12-23.md)
+
+- [Marchés publics : le CCGT de contrôle technique est abrogé](2026-12-23/marches-publics-le-ccgt-de-controle-technique-est-abroge.md) <sub>· `Travaux & maintenance` `Achats` · Travaux & maintenance · **Toutes les caisses** · Journal officiel (Légifrance) · 10/10</sub>
+- [Marchés de travaux : le dérapage prévisible du chantier compte dès l'estimation](2026-12-23/marches-de-travaux-le-derapage-previsible-du-chantier-compte.md) <sub>· `Achats` `Travaux & maintenance` · Procédures · **Toutes les caisses** · Landot & associés · 9.5/10</sub>
+- [Facturation électronique : des députés demandent une tolérance en 2027](2026-12-23/facturation-electronique-des-deputes-demandent-une-tolerance.md) <sub>· `Budget` `Achats` · Facturation & paiement · **Toutes les caisses** · LégiFiscal · 7.8/10</sub>
+- [Centrale d'achat territoriale : une fiche pratique sur les conditions de réussite](2026-12-23/centrale-d-achat-territoriale-une-fiche-pratique-sur-les-con.md) <sub>· `Achats` · Centrales d'achat · La Gazette des Communes (commande publique) · 7/10</sub>
 
 ## [Mardi 22 décembre 2026](2026-12-22.md)
 
