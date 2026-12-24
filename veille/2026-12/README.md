@@ -2,7 +2,14 @@
 
 # Décembre 2026
 
-<sub>‹ [Novembre 2026](../2026-11/README.md) · 22 éditions · 36 actus</sub>
+<sub>‹ [Novembre 2026](../2026-11/README.md) · 23 éditions · 40 actus</sub>
+
+## [Jeudi 24 décembre 2026](2026-12-24.md)
+
+- [Un décret fixe les caractéristiques du portail numérique des droits sociaux](2026-12-24/un-decret-fixe-les-caracteristiques-du-portail-numerique-des.md) <sub>· `Budget` `Droit (perso)` · Santé & protection sociale · **Toutes les caisses** · Journal officiel (Légifrance) · 8/10</sub>
+- [Marchés publics : ce que changerait le règlement européen PPA](2026-12-24/marches-publics-ce-que-changerait-le-reglement-europeen-ppa.md) <sub>· `Achats` · Europe · Association des Acheteurs Publics · 8/10</sub>
+- [Offre anormalement basse : la mutualisation entre deux marchés ne suffit pas](2026-12-24/offre-anormalement-basse-la-mutualisation-entre-deux-marches.md) <sub>· `Achats` · Procédures · Landot & associés · 8/10</sub>
+- [Recours Tarn-et-Garonne : une personne publique tierce doit prouver qu'elle est lésée](2026-12-24/recours-tarn-et-garonne-une-personne-publique-tierce-doit-pr.md) <sub>· `Achats` `Droit (perso)` · Jurisprudence · Landot & associés · 7/10</sub>
 
 ## [Mercredi 23 décembre 2026](2026-12-23.md)
 

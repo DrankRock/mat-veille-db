@@ -2,12 +2,14 @@
 
 # Droit (perso)
 
-<sub>20 actus · priorité perso</sub>
+<sub>22 actus · priorité perso</sub>
 
 > Droit public et jurisprudence sans effet pratique direct pour un pôle : intérêt personnel de la lectrice.
 
 ## Décembre 2026
 
+- **jeu. 24 déc.** · [Un décret fixe les caractéristiques du portail numérique des droits sociaux](../veille/2026-12/2026-12-24/un-decret-fixe-les-caracteristiques-du-portail-numerique-des.md) <sub>· Santé & protection sociale · **Toutes les caisses** · 8/10</sub>
+- **jeu. 24 déc.** · [Recours Tarn-et-Garonne : une personne publique tierce doit prouver qu'elle est lésée](../veille/2026-12/2026-12-24/recours-tarn-et-garonne-une-personne-publique-tierce-doit-pr.md) <sub>· Jurisprudence · 7/10</sub>
 - **lun. 14 déc.** · [Marchés de prestations juridiques : un article de doctrine sur des « frontières mouvantes »](../veille/2026-12/2026-12-14/marches-de-prestations-juridiques-un-article-de-doctrine-sur.md) <sub>· Procédures · 7/10</sub>
 - **dim. 13 déc.** · [Mobilier urbain : une convention d'occupation requalifiée en marché public](../veille/2026-12/2026-12-13/mobilier-urbain-une-convention-d-occupation-requalifiee-en-m.md) <sub>· Jurisprudence · 7/10</sub>
 - **sam. 12 déc.** · [NIS 2 : accord en CMP sur la transposition, nouvelles obligations pour les collectivités](../veille/2026-12/2026-12-12/nis-2-accord-en-cmp-sur-la-transposition-nouvelles-obligatio.md) <sub>· Dématérialisation · 7/10</sub>

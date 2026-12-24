@@ -2,12 +2,15 @@
 
 # Achats
 
-<sub>83 actus · priorité haute</sub>
+<sub>86 actus · priorité haute</sub>
 
 > Passation et stratégie d'achat de la caisse : procédures, seuils, mutualisation avec l'Ucanss, l'UGAP ou les caisses de la région, clauses sociales et environnementales, relation fournisseurs.
 
 ## Décembre 2026
 
+- **jeu. 24 déc.** · [Marchés publics : ce que changerait le règlement européen PPA](../veille/2026-12/2026-12-24/marches-publics-ce-que-changerait-le-reglement-europeen-ppa.md) <sub>· Europe · 8/10</sub>
+- **jeu. 24 déc.** · [Offre anormalement basse : la mutualisation entre deux marchés ne suffit pas](../veille/2026-12/2026-12-24/offre-anormalement-basse-la-mutualisation-entre-deux-marches.md) <sub>· Procédures · 8/10</sub>
+- **jeu. 24 déc.** · [Recours Tarn-et-Garonne : une personne publique tierce doit prouver qu'elle est lésée](../veille/2026-12/2026-12-24/recours-tarn-et-garonne-une-personne-publique-tierce-doit-pr.md) <sub>· Jurisprudence · 7/10</sub>
 - **mer. 23 déc.** · [Marchés publics : le CCGT de contrôle technique est abrogé](../veille/2026-12/2026-12-23/marches-publics-le-ccgt-de-controle-technique-est-abroge.md) <sub>· Travaux & maintenance · **Toutes les caisses** · 10/10</sub>
 - **mer. 23 déc.** · [Marchés de travaux : le dérapage prévisible du chantier compte dès l'estimation](../veille/2026-12/2026-12-23/marches-de-travaux-le-derapage-previsible-du-chantier-compte.md) <sub>· Procédures · **Toutes les caisses** · 9.5/10</sub>
 - **mer. 23 déc.** · [Facturation électronique : des députés demandent une tolérance en 2027](../veille/2026-12/2026-12-23/facturation-electronique-des-deputes-demandent-une-tolerance.md) <sub>· Facturation & paiement · **Toutes les caisses** · 7.8/10</sub>
