@@ -2,12 +2,13 @@
 
 # Toutes les éditions
 
-<sub>73 éditions · 144 actus depuis le 28 septembre 2026</sub>
+<sub>74 éditions · 148 actus depuis le 28 septembre 2026</sub>
 
 ## [Décembre 2026](2026-12/README.md)
 
 | Jour | Actus | À la une |
 | --- | --- | --- |
+| [ven. 25 déc.](2026-12/2026-12-25.md) | 4 | [Délai de remise des offres trop court : le contrat peut tomber après signature](2026-12/2026-12-25/delai-de-remise-des-offres-trop-court-le-contrat-peut-tomber.md) |
 | [jeu. 24 déc.](2026-12/2026-12-24.md) | 4 | [Un décret fixe les caractéristiques du portail numérique des droits sociaux](2026-12/2026-12-24/un-decret-fixe-les-caracteristiques-du-portail-numerique-des.md) |
 | [mer. 23 déc.](2026-12/2026-12-23.md) | 4 | [Marchés publics : le CCGT de contrôle technique est abrogé](2026-12/2026-12-23/marches-publics-le-ccgt-de-controle-technique-est-abroge.md) |
 | [mar. 22 déc.](2026-12/2026-12-22.md) | 1 | [Retrait de travaux ou avenant en moins-value : indemnité — source non consultable](2026-12/2026-12-22/retrait-de-travaux-ou-avenant-en-moins-value-indemnite-sourc.md) |

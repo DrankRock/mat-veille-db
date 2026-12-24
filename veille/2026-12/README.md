@@ -2,7 +2,14 @@
 
 # Décembre 2026
 
-<sub>‹ [Novembre 2026](../2026-11/README.md) · 23 éditions · 40 actus</sub>
+<sub>‹ [Novembre 2026](../2026-11/README.md) · 24 éditions · 44 actus</sub>
+
+## [Vendredi 25 décembre 2026](2026-12-25.md)
+
+- [Délai de remise des offres trop court : le contrat peut tomber après signature](2026-12-25/delai-de-remise-des-offres-trop-court-le-contrat-peut-tomber.md) <sub>· `Achats` · Procédures · Landot & associés · 7/10</sub>
+- [Cyberattaque chez Basware, acteur de la facturation électronique](2026-12-25/cyberattaque-chez-basware-acteur-de-la-facturation-electroni.md) <sub>· `Budget` `Achats` · Facturation & paiement · **Utile CPAM** · FrenchBreaches · 6.3/10</sub>
+- [Centrales d'achat : Bercy rappellerait aux communes qu'elles peuvent s'en passer](2026-12-25/centrales-d-achat-bercy-rappellerait-aux-communes-qu-elles-p.md) <sub>· `Achats` · Centrales d'achat · Politique Matin · 6.3/10</sub>
+- [Travail dissimulé : les maîtres d'ouvrage devraient contrôler leurs sous-traitants dès 5 000 €](2026-12-25/travail-dissimule-les-maitres-d-ouvrage-devraient-controler.md) <sub>· `Achats` `Travaux & maintenance` · Exécution des marchés · Juriguide · 6.3/10</sub>
 
 ## [Jeudi 24 décembre 2026](2026-12-24.md)
 

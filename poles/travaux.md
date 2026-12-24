@@ -2,12 +2,13 @@
 
 # Travaux & maintenance
 
-<sub>30 actus · priorité haute</sub>
+<sub>31 actus · priorité haute</sub>
 
 > Marchés de travaux et de maintenance des bâtiments, suivis avec la direction : CCAG travaux, réception des travaux, garanties, maintenance multitechnique, contrôles réglementaires, sécurité incendie, amiante, indices BT.
 
 ## Décembre 2026
 
+- **ven. 25 déc.** · [Travail dissimulé : les maîtres d'ouvrage devraient contrôler leurs sous-traitants dès 5 000 €](../veille/2026-12/2026-12-25/travail-dissimule-les-maitres-d-ouvrage-devraient-controler.md) <sub>· Exécution des marchés · 6.3/10</sub>
 - **mer. 23 déc.** · [Marchés publics : le CCGT de contrôle technique est abrogé](../veille/2026-12/2026-12-23/marches-publics-le-ccgt-de-controle-technique-est-abroge.md) <sub>· Travaux & maintenance · **Toutes les caisses** · 10/10</sub>
 - **mer. 23 déc.** · [Marchés de travaux : le dérapage prévisible du chantier compte dès l'estimation](../veille/2026-12/2026-12-23/marches-de-travaux-le-derapage-previsible-du-chantier-compte.md) <sub>· Procédures · **Toutes les caisses** · 9.5/10</sub>
 - **mar. 22 déc.** · [Retrait de travaux ou avenant en moins-value : indemnité — source non consultable](../veille/2026-12/2026-12-22/retrait-de-travaux-ou-avenant-en-moins-value-indemnite-sourc.md) <sub>· Exécution des marchés · 6.3/10</sub>

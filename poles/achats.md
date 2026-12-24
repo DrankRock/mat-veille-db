@@ -2,12 +2,16 @@
 
 # Achats
 
-<sub>86 actus · priorité haute</sub>
+<sub>90 actus · priorité haute</sub>
 
 > Passation et stratégie d'achat de la caisse : procédures, seuils, mutualisation avec l'Ucanss, l'UGAP ou les caisses de la région, clauses sociales et environnementales, relation fournisseurs.
 
 ## Décembre 2026
 
+- **ven. 25 déc.** · [Délai de remise des offres trop court : le contrat peut tomber après signature](../veille/2026-12/2026-12-25/delai-de-remise-des-offres-trop-court-le-contrat-peut-tomber.md) <sub>· Procédures · 7/10</sub>
+- **ven. 25 déc.** · [Cyberattaque chez Basware, acteur de la facturation électronique](../veille/2026-12/2026-12-25/cyberattaque-chez-basware-acteur-de-la-facturation-electroni.md) <sub>· Facturation & paiement · **Utile CPAM** · 6.3/10</sub>
+- **ven. 25 déc.** · [Centrales d'achat : Bercy rappellerait aux communes qu'elles peuvent s'en passer](../veille/2026-12/2026-12-25/centrales-d-achat-bercy-rappellerait-aux-communes-qu-elles-p.md) <sub>· Centrales d'achat · 6.3/10</sub>
+- **ven. 25 déc.** · [Travail dissimulé : les maîtres d'ouvrage devraient contrôler leurs sous-traitants dès 5 000 €](../veille/2026-12/2026-12-25/travail-dissimule-les-maitres-d-ouvrage-devraient-controler.md) <sub>· Exécution des marchés · 6.3/10</sub>
 - **jeu. 24 déc.** · [Marchés publics : ce que changerait le règlement européen PPA](../veille/2026-12/2026-12-24/marches-publics-ce-que-changerait-le-reglement-europeen-ppa.md) <sub>· Europe · 8/10</sub>
 - **jeu. 24 déc.** · [Offre anormalement basse : la mutualisation entre deux marchés ne suffit pas](../veille/2026-12/2026-12-24/offre-anormalement-basse-la-mutualisation-entre-deux-marches.md) <sub>· Procédures · 8/10</sub>
 - **jeu. 24 déc.** · [Recours Tarn-et-Garonne : une personne publique tierce doit prouver qu'elle est lésée](../veille/2026-12/2026-12-24/recours-tarn-et-garonne-une-personne-publique-tierce-doit-pr.md) <sub>· Jurisprudence · 7/10</sub>
