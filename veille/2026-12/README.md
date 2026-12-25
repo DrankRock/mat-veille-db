@@ -2,7 +2,13 @@
 
 # Décembre 2026
 
-<sub>‹ [Novembre 2026](../2026-11/README.md) · 24 éditions · 44 actus</sub>
+<sub>‹ [Novembre 2026](../2026-11/README.md) · 25 éditions · 47 actus</sub>
+
+## [Samedi 26 décembre 2026](2026-12-26.md)
+
+- [Création d'AMBRE, qui pourra acheter en centrale d'achat pour l'enseignement supérieur](2026-12-26/creation-d-ambre-qui-pourra-acheter-en-centrale-d-achat-pour.md) <sub>· `Achats` · Centrales d'achat · Journal officiel (Légifrance) · 7.5/10</sub>
+- [Cybersécurité : une loi renforce la résilience des infrastructures critiques](2026-12-26/cybersecurite-une-loi-renforce-la-resilience-des-infrastruct.md) <sub>· `Droit (perso)` `Moyens généraux` · Droit public général · **Toutes les caisses** · Journal officiel (Légifrance) · 7/10</sub>
+- [Facture électronique : sanctions 2026-2027, la source n'est pas exploitable](2026-12-26/facture-electronique-sanctions-2026-2027-la-source-n-est-pas.md) <sub>· `Budget` · Facturation & paiement · **Toutes les caisses** · www.comptanoo.com · 6.8/10</sub>
 
 ## [Vendredi 25 décembre 2026](2026-12-25.md)
 

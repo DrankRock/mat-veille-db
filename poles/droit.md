@@ -2,12 +2,13 @@
 
 # Droit (perso)
 
-<sub>22 actus · priorité perso</sub>
+<sub>23 actus · priorité perso</sub>
 
 > Droit public et jurisprudence sans effet pratique direct pour un pôle : intérêt personnel de la lectrice.
 
 ## Décembre 2026
 
+- **sam. 26 déc.** · [Cybersécurité : une loi renforce la résilience des infrastructures critiques](../veille/2026-12/2026-12-26/cybersecurite-une-loi-renforce-la-resilience-des-infrastruct.md) <sub>· Droit public général · **Toutes les caisses** · 7/10</sub>
 - **jeu. 24 déc.** · [Un décret fixe les caractéristiques du portail numérique des droits sociaux](../veille/2026-12/2026-12-24/un-decret-fixe-les-caracteristiques-du-portail-numerique-des.md) <sub>· Santé & protection sociale · **Toutes les caisses** · 8/10</sub>
 - **jeu. 24 déc.** · [Recours Tarn-et-Garonne : une personne publique tierce doit prouver qu'elle est lésée](../veille/2026-12/2026-12-24/recours-tarn-et-garonne-une-personne-publique-tierce-doit-pr.md) <sub>· Jurisprudence · 7/10</sub>
 - **lun. 14 déc.** · [Marchés de prestations juridiques : un article de doctrine sur des « frontières mouvantes »](../veille/2026-12/2026-12-14/marches-de-prestations-juridiques-un-article-de-doctrine-sur.md) <sub>· Procédures · 7/10</sub>

@@ -1,42 +1,36 @@
 # Mat-Veille
 
-<sub>Veille commande publique · CPAM de l'Isère · mise à jour le 25 décembre 2026 à 00:10</sub>
+<sub>Veille commande publique · CPAM de l'Isère · mise à jour le 26 décembre 2026 à 00:08</sub>
 
-## [Vendredi 25 décembre 2026](veille/2026-12/2026-12-25.md)
+## [Samedi 26 décembre 2026](veille/2026-12/2026-12-26.md)
 
-<sub>Dernière édition · 4 actus sur 28 contenus examinés</sub>
+<sub>Dernière édition · 3 actus sur 39 contenus examinés</sub>
 
-### [Délai de remise des offres trop court : le contrat peut tomber après signature](veille/2026-12/2026-12-25/delai-de-remise-des-offres-trop-court-le-contrat-peut-tomber.md)
+### [Création d'AMBRE, qui pourra acheter en centrale d'achat pour l'enseignement supérieur](veille/2026-12/2026-12-26/creation-d-ambre-qui-pourra-acheter-en-centrale-d-achat-pour.md)
 
-<sub>`Achats` · Procédures · Landot & associés · 7/10</sub>
+<sub>`Achats` · Centrales d'achat · Journal officiel (Légifrance) · 7.5/10</sub>
 
-Un jugement du tribunal administratif de Bastia juge qu'un délai de remise des offres de cinq jours ouvrés, pour un accord-cadre de fournitures de quatre ans, est manifestement inadapté. Le contrat encourt la résiliation, même déjà signé.
+Un décret crée l'Agence de mutualisation pour les bibliothèques, la recherche et l'enseignement supérieur (AMBRE), établissement public administratif. Elle pourra exercer les missions d'une centrale d'achat du Code de la commande publique.
 
-### [Cyberattaque chez Basware, acteur de la facturation électronique](veille/2026-12/2026-12-25/cyberattaque-chez-basware-acteur-de-la-facturation-electroni.md)
+### [Cybersécurité : une loi renforce la résilience des infrastructures critiques](veille/2026-12/2026-12-26/cybersecurite-une-loi-renforce-la-resilience-des-infrastruct.md)
 
-<sub>`Budget` `Achats` · Facturation & paiement · **Utile CPAM** · FrenchBreaches · 6.3/10</sub>
+<sub>`Droit (perso)` `Moyens généraux` · Droit public général · **Toutes les caisses** · Journal officiel (Légifrance) · 7/10</sub>
 
-Le titre d'un article de FrenchBreaches annonce une cyberattaque chez Basware, éditeur de facturation électronique utilisé par de grandes entreprises françaises. Le corps de l'article n'est pas accessible dans la source fournie.
+Une loi du 23 décembre 2026 modifie le code de la sécurité sociale et organise la stratégie nationale de cybersécurité. Les décrets d'application ne sont pas encore connus.
 
-### [Centrales d'achat : Bercy rappellerait aux communes qu'elles peuvent s'en passer](veille/2026-12/2026-12-25/centrales-d-achat-bercy-rappellerait-aux-communes-qu-elles-p.md)
+### [Facture électronique : sanctions 2026-2027, la source n'est pas exploitable](veille/2026-12/2026-12-26/facture-electronique-sanctions-2026-2027-la-source-n-est-pas.md)
 
-<sub>`Achats` · Centrales d'achat · Politique Matin · 6.3/10</sub>
+<sub>`Budget` · Facturation & paiement · **Toutes les caisses** · www.comptanoo.com · 6.8/10</sub>
 
-Le titre d'un article de Politique Matin indique que Bercy rappelle aux communes qu'elles peuvent se passer des centrales d'achat. Le corps de l'article n'est pas accessible : la source fournie est une page de consentement aux cookies.
-
-### [Travail dissimulé : les maîtres d'ouvrage devraient contrôler leurs sous-traitants dès 5 000 €](veille/2026-12/2026-12-25/travail-dissimule-les-maitres-d-ouvrage-devraient-controler.md)
-
-<sub>`Achats` `Travaux & maintenance` · Exécution des marchés · Juriguide · 6.3/10</sub>
-
-Le Juriguide annonce que les maîtres d'ouvrage devront contrôler leurs sous-traitants sur le travail dissimulé dès 5 000 euros. Attention : le contenu transmis s'arrête à ce titre, sans aucun détail.
+Le lien fourni renvoie vers un écran de consentement aux cookies, pas vers l'article. Seul le titre est connu : aucune information sur les sanctions de la facture électronique ne peut être reprise.
 
 ## À lire dans la bibliothèque
 
-**Étude de cas** · [L'affaire du sang contaminé : la responsabilité de l'État et l'achat public de produits sanguins](bibliotheque/etudes-de-cas/etude-affaire-affaire-du-sang-contamine.md)
+**Étude de cas** · [Affaire du Département de Tarn-et-Garonne (CE, Assemblée, 4 avril 2014) : qualifier le contrat, puis trouver qui peut l'attaquer](bibliotheque/etudes-de-cas/etude-affaire-affaire-du-departement-de-tarn-et-garonne.md)
 
-<sub>Achat public en santé et protection sociale · Pratique · **Utile CPAM** · 13 min</sub>
+<sub>Concessions et délégations de service public · Expert · 8 min</sub>
 
-En 1991, la presse révèle que le Centre national de transfusion sanguine a distribué des produits sanguins contaminés par le VIH à des hémophiles. L'affaire montre comment l'État a été jugé responsable d'une faute simple dans le contrôle sanitaire, comment des médecins et des ministres ont été poursuivis devant des juges différents, et pourquoi la responsabilité du fournisseur de produits sanguins est une obligation de sécurité de résultat.
+Un conseiller général attaque la délibération autorisant un marché de location de véhicules signé par son département ; la voie de droit classique des tiers se révèle inadaptée et le Conseil d'État en construit une nouvelle, ouverte à tout tiers lésé. L'affaire rappelle qu'avant de chercher qui peut attaquer un contrat, il faut le qualifier : marché public ou délégation de service public.
 
 **Fiche** · [Qu'est-ce qu'un marché public ? Définition légale et principes fondateurs](bibliotheque/fiches/fiche-definition-marche-public.md)
 
@@ -48,16 +42,16 @@ Le marché public est un contrat par lequel une personne publique achète des tr
 
 | Jour | Actus | À la une |
 | --- | --- | --- |
+| [ven. 25 déc.](veille/2026-12/2026-12-25.md) | 4 | [Délai de remise des offres trop court : le contrat peut tomber après signature](veille/2026-12/2026-12-25/delai-de-remise-des-offres-trop-court-le-contrat-peut-tomber.md) |
 | [jeu. 24 déc.](veille/2026-12/2026-12-24.md) | 4 | [Un décret fixe les caractéristiques du portail numérique des droits sociaux](veille/2026-12/2026-12-24/un-decret-fixe-les-caracteristiques-du-portail-numerique-des.md) |
 | [mer. 23 déc.](veille/2026-12/2026-12-23.md) | 4 | [Marchés publics : le CCGT de contrôle technique est abrogé](veille/2026-12/2026-12-23/marches-publics-le-ccgt-de-controle-technique-est-abroge.md) |
 | [mar. 22 déc.](veille/2026-12/2026-12-22.md) | 1 | [Retrait de travaux ou avenant en moins-value : indemnité — source non consultable](veille/2026-12/2026-12-22/retrait-de-travaux-ou-avenant-en-moins-value-indemnite-sourc.md) |
 | [lun. 21 déc.](veille/2026-12/2026-12-21.md) | 1 | [Corse : la commande publique routière pèche par sa programmation](veille/2026-12/2026-12-21/corse-la-commande-publique-routiere-peche-par-sa-programmati.md) |
 | [dim. 20 déc.](veille/2026-12/2026-12-20.md) | — | <sub>Rien de nouveau</sub> |
 | [sam. 19 déc.](veille/2026-12/2026-12-19.md) | — | <sub>Rien de nouveau</sub> |
-| [ven. 18 déc.](veille/2026-12/2026-12-18.md) | 3 | [Ratification de l'accord de passation conjointe du marché de la plateforme MACF](veille/2026-12/2026-12-18/ratification-de-l-accord-de-passation-conjointe-du-marche-de.md) |
 
 ## Parcourir
 
-- **[Toutes les éditions](veille/README.md)** · 74 éditions, 148 actus, rangées par mois
-- **[Par pôle](poles/README.md)** · [Achats](poles/achats.md) (90) · [Budget](poles/budget.md) (33) · [Patrimoine](poles/patrimoine.md) (12) · [Travaux & maintenance](poles/travaux.md) (31) · [EM2I](poles/em2i.md) (5) · [Droit (perso)](poles/droit.md) (22)
+- **[Toutes les éditions](veille/README.md)** · 75 éditions, 151 actus, rangées par mois
+- **[Par pôle](poles/README.md)** · [Achats](poles/achats.md) (91) · [Budget](poles/budget.md) (34) · [Patrimoine](poles/patrimoine.md) (12) · [Travaux & maintenance](poles/travaux.md) (31) · [EM2I](poles/em2i.md) (5) · [Moyens généraux](poles/moyens.md) (1) · [Droit (perso)](poles/droit.md) (23)
 - **[Bibliothèque](bibliotheque/README.md)** · [49 études de cas](bibliotheque/etudes-de-cas/README.md) · [1 fiche](bibliotheque/fiches/README.md) · [0 article](bibliotheque/articles/README.md)

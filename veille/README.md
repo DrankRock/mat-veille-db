@@ -2,12 +2,13 @@
 
 # Toutes les éditions
 
-<sub>74 éditions · 148 actus depuis le 28 septembre 2026</sub>
+<sub>75 éditions · 151 actus depuis le 28 septembre 2026</sub>
 
 ## [Décembre 2026](2026-12/README.md)
 
 | Jour | Actus | À la une |
 | --- | --- | --- |
+| [sam. 26 déc.](2026-12/2026-12-26.md) | 3 | [Création d'AMBRE, qui pourra acheter en centrale d'achat pour l'enseignement supérieur](2026-12/2026-12-26/creation-d-ambre-qui-pourra-acheter-en-centrale-d-achat-pour.md) |
 | [ven. 25 déc.](2026-12/2026-12-25.md) | 4 | [Délai de remise des offres trop court : le contrat peut tomber après signature](2026-12/2026-12-25/delai-de-remise-des-offres-trop-court-le-contrat-peut-tomber.md) |
 | [jeu. 24 déc.](2026-12/2026-12-24.md) | 4 | [Un décret fixe les caractéristiques du portail numérique des droits sociaux](2026-12/2026-12-24/un-decret-fixe-les-caracteristiques-du-portail-numerique-des.md) |
 | [mer. 23 déc.](2026-12/2026-12-23.md) | 4 | [Marchés publics : le CCGT de contrôle technique est abrogé](2026-12/2026-12-23/marches-publics-le-ccgt-de-controle-technique-est-abroge.md) |
