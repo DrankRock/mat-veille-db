@@ -24,8 +24,9 @@ Pour un acheteur public, aucune adaptation de procédure ne peut être tirée de
 | --- | --- | --- |
 | **Juriguide** | [Lire l'original](<https://consent.google.com/c/o?continue=https%3A%2F%2Fnews.google.com%2Frss%2Farticles%2FCBMiqgFBVV95cUxONlVHYmszd3VBbHdiWE1UM2hiQWNIU0tOQjhZNWVUbmY3ci1sOEUxanRwNHdPS21oMEpDeTU0bWJ3Ql9SaTBmZkhoT3lqd2lWZTVOdWZRU1BJcjdIVVdXcHdJajV4bTkwTTFWQVpkRTlUMm8yQmQtOEZ5NXI0VUs3bGxQNVRsR0pOMVF1aHVOTnVGanFZc21maE1wa2NabU1PM0hlRUNneDhNUQ%3Foc%3D5&hl=fr&ppc=%5B%5B43%2Cnull%2Cnull%2C%5Bnull%2Cnull%2Cnull%2Cnull%2C%5Bnull%2C2%5D%5D%5D%2C%5B127833282%2C45%2Cnull%2Cnull%2C5%5D%2C%5B%5Bnull%2Cnull%2C%226ba05dee-d873-4e92-ac00-4c7400154fe3%22%5D%5D%2C%5Bnull%2C1%2C2%5D%2C%5B%5B0%5D%5D%5D&srcsid=true>) | 23 déc. |
 | AEF info | [Travail dissimulé : un décret renforce les contrôles ainsi que les obligations des donneurs d'ordre et des plateformes](<https://news.google.com/rss/articles/CBMi6AFBVV95cUxNd1JsQURnMl9XV052WFRqaUs0UEJpdzFRS0U0QnhQVlF5OElQMjZuNVBzcG9OTktVLXpFdml1QVpnN29rMjJtLWZ5aVpjT2paVjZ3dUlCUWF4TG44V2ktSGcyZWQxY3hPWEd1eXVhVlYyaWVBUjlWdC1RVzVhQU00c1RIVGVhMlpHQjQzZVRuMXhtcHRybWFkUHJmWjFKLV94TFZGX2lGdl9Ua0N1UEJNVG9ZVXdvbUFNRS1yNTFFTF84dmRQSDdJeHdQb0dGMlFkN1VzSW50QnV3UXUxMzVkVVdKYmxDb2VR?oc=5>) | 22 déc. |
+| Journal officiel (Légifrance) · officielle | [Décret n° 2026-1253 du 25 décembre 2026 relatif à l'obligation de vigilance du maître de l'ouvrage en matière de travail dissimulé](<https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055346401>) | 27 déc. |
 
-<sub>Recoupé · 2 sources</sub>
+<sub>Source officielle · 3 sources</sub>
 
 <sub>Mots-clés : travail dissimulé, sous-traitance, maître d'ouvrage, contrôle, seuil 5000 euros</sub>
 
