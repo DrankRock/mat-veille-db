@@ -23,8 +23,9 @@ En l'état, aucun point pratique ne peut être tiré de cette source. Il faut r�
 | Source | Article | Date |
 | --- | --- | --- |
 | **Hassan KOHEN** | [Lire l'original](<https://consent.google.com/c/o?continue=https%3A%2F%2Fnews.google.com%2Frss%2Farticles%2FCBMijwFBVV95cUxPU3ZqWUFhejF4d29aQXRsd1k1ZWhmTnJZMG1RRXloUWZDMS04Vnh2NWRvWE9CcW5MUHBwaXpQSWtBWV83b1VZSEVkQUhyblFRekRpYUozbFlqT2ZGMGhWNHVreFU3U25OSUY5cWhIdk4xUGFSOEpGUkljN3E5VGdybjdoWUNGUHJuQkZuZGpEYw%3Foc%3D5&hl=fr&ppc=%5B%5B43%2Cnull%2Cnull%2C%5Bnull%2Cnull%2Cnull%2Cnull%2C%5Bnull%2C2%5D%5D%5D%2C%5B127833282%2C45%2Cnull%2Cnull%2C5%5D%2C%5B%5Bnull%2Cnull%2C%22861def95-45e7-4b4f-8f91-e068f914f877%22%5D%5D%2C%5Bnull%2C1%2C2%5D%2C%5B%5B0%5D%5D%5D&srcsid=true>) | 21 déc. |
+| Agorapublix | [Re : Fondement avenant moins-value](<https://agorapublix.com/index.php?topic=45450.msg434243>) | 24 déc. |
 
-<sub>Source unique · 1 source</sub>
+<sub>Recoupé · 2 sources</sub>
 
 <sub>Mots-clés : moins-value, avenant, travaux retirés, indemnité, exécution du marché</sub>
 

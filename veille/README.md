@@ -2,12 +2,13 @@
 
 # Toutes les éditions
 
-<sub>76 éditions · 151 actus depuis le 28 septembre 2026</sub>
+<sub>77 éditions · 152 actus depuis le 28 septembre 2026</sub>
 
 ## [Décembre 2026](2026-12/README.md)
 
 | Jour | Actus | À la une |
 | --- | --- | --- |
+| [lun. 28 déc.](2026-12/2026-12-28.md) | 1 | [Décret BACS : report à 2030 annoncé, texte de l'article inaccessible](2026-12/2026-12-28/decret-bacs-report-a-2030-annonce-texte-de-l-article-inacces.md) |
 | [dim. 27 déc.](2026-12/2026-12-27.md) | — | <sub>Rien de nouveau</sub> |
 | [sam. 26 déc.](2026-12/2026-12-26.md) | 3 | [Création d'AMBRE, qui pourra acheter en centrale d'achat pour l'enseignement supérieur](2026-12/2026-12-26/creation-d-ambre-qui-pourra-acheter-en-centrale-d-achat-pour.md) |
 | [ven. 25 déc.](2026-12/2026-12-25.md) | 4 | [Délai de remise des offres trop court : le contrat peut tomber après signature](2026-12/2026-12-25/delai-de-remise-des-offres-trop-court-le-contrat-peut-tomber.md) |
