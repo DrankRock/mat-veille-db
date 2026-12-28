@@ -2,12 +2,13 @@
 
 # Toutes les éditions
 
-<sub>77 éditions · 152 actus depuis le 28 septembre 2026</sub>
+<sub>78 éditions · 154 actus depuis le 28 septembre 2026</sub>
 
 ## [Décembre 2026](2026-12/README.md)
 
 | Jour | Actus | À la une |
 | --- | --- | --- |
+| [mar. 29 déc.](2026-12/2026-12-29.md) | 2 | [Nombre de pages du mémoire technique : ce n'est pas un sous-critère de notation](2026-12/2026-12-29/nombre-de-pages-du-memoire-technique-ce-n-est-pas-un-sous-cr.md) |
 | [lun. 28 déc.](2026-12/2026-12-28.md) | 1 | [Décret BACS : report à 2030 annoncé, texte de l'article inaccessible](2026-12/2026-12-28/decret-bacs-report-a-2030-annonce-texte-de-l-article-inacces.md) |
 | [dim. 27 déc.](2026-12/2026-12-27.md) | — | <sub>Rien de nouveau</sub> |
 | [sam. 26 déc.](2026-12/2026-12-26.md) | 3 | [Création d'AMBRE, qui pourra acheter en centrale d'achat pour l'enseignement supérieur](2026-12/2026-12-26/creation-d-ambre-qui-pourra-acheter-en-centrale-d-achat-pour.md) |

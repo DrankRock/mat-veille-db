@@ -2,12 +2,14 @@
 
 # Achats
 
-<sub>91 actus · priorité haute</sub>
+<sub>93 actus · priorité haute</sub>
 
 > Passation et stratégie d'achat de la caisse : procédures, seuils, mutualisation avec l'Ucanss, l'UGAP ou les caisses de la région, clauses sociales et environnementales, relation fournisseurs.
 
 ## Décembre 2026
 
+- **mar. 29 déc.** · [Nombre de pages du mémoire technique : ce n'est pas un sous-critère de notation](../veille/2026-12/2026-12-29/nombre-de-pages-du-memoire-technique-ce-n-est-pas-un-sous-cr.md) <sub>· Procédures · **Utile CPAM** · 8/10</sub>
+- **mar. 29 déc.** · [Résilier une DSP après une alternance municipale : un nouveau projet peut suffire](../veille/2026-12/2026-12-29/resilier-une-dsp-apres-une-alternance-municipale-un-nouveau.md) <sub>· Exécution des marchés · 7/10</sub>
 - **sam. 26 déc.** · [Création d'AMBRE, qui pourra acheter en centrale d'achat pour l'enseignement supérieur](../veille/2026-12/2026-12-26/creation-d-ambre-qui-pourra-acheter-en-centrale-d-achat-pour.md) <sub>· Centrales d'achat · 7.5/10</sub>
 - **ven. 25 déc.** · [Délai de remise des offres trop court : le contrat peut tomber après signature](../veille/2026-12/2026-12-25/delai-de-remise-des-offres-trop-court-le-contrat-peut-tomber.md) <sub>· Procédures · 7/10</sub>
 - **ven. 25 déc.** · [Cyberattaque chez Basware, acteur de la facturation électronique](../veille/2026-12/2026-12-25/cyberattaque-chez-basware-acteur-de-la-facturation-electroni.md) <sub>· Facturation & paiement · **Utile CPAM** · 6.3/10</sub>

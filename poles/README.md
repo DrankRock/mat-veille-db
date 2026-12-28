@@ -4,7 +4,7 @@
 
 | Pôle | Actus | Dernière |
 | --- | --- | --- |
-| [Achats](achats.md) | 91 | sam. 26 déc. · [Création d'AMBRE, qui pourra acheter en centrale d'achat pour l'enseignement supérieur](../veille/2026-12/2026-12-26/creation-d-ambre-qui-pourra-acheter-en-centrale-d-achat-pour.md) |
+| [Achats](achats.md) | 93 | mar. 29 déc. · [Nombre de pages du mémoire technique : ce n'est pas un sous-critère de notation](../veille/2026-12/2026-12-29/nombre-de-pages-du-memoire-technique-ce-n-est-pas-un-sous-cr.md) |
 | [Budget](budget.md) | 34 | sam. 26 déc. · [Facture électronique : sanctions 2026-2027, la source n'est pas exploitable](../veille/2026-12/2026-12-26/facture-electronique-sanctions-2026-2027-la-source-n-est-pas.md) |
 | [Patrimoine](patrimoine.md) | 13 | lun. 28 déc. · [Décret BACS : report à 2030 annoncé, texte de l'article inaccessible](../veille/2026-12/2026-12-28/decret-bacs-report-a-2030-annonce-texte-de-l-article-inacces.md) |
 | [Travaux & maintenance](travaux.md) | 31 | ven. 25 déc. · [Travail dissimulé : les maîtres d'ouvrage devraient contrôler leurs sous-traitants dès 5 000 €](../veille/2026-12/2026-12-25/travail-dissimule-les-maitres-d-ouvrage-devraient-controler.md) |

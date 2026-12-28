@@ -2,7 +2,12 @@
 
 # Décembre 2026
 
-<sub>‹ [Novembre 2026](../2026-11/README.md) · 27 éditions · 48 actus</sub>
+<sub>‹ [Novembre 2026](../2026-11/README.md) · 28 éditions · 50 actus</sub>
+
+## [Mardi 29 décembre 2026](2026-12-29.md)
+
+- [Nombre de pages du mémoire technique : ce n'est pas un sous-critère de notation](2026-12-29/nombre-de-pages-du-memoire-technique-ce-n-est-pas-un-sous-cr.md) <sub>· `Achats` · Procédures · **Utile CPAM** · Landot & associés · 8/10</sub>
+- [Résilier une DSP après une alternance municipale : un nouveau projet peut suffire](2026-12-29/resilier-une-dsp-apres-une-alternance-municipale-un-nouveau.md) <sub>· `Achats` · Exécution des marchés · Landot & associés · 7/10</sub>
 
 ## [Lundi 28 décembre 2026](2026-12-28.md)
 
