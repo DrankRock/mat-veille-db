@@ -2,12 +2,14 @@
 
 # Patrimoine
 
-<sub>13 actus · priorité haute</sub>
+<sub>15 actus · priorité haute</sub>
 
 > Gestion du parc immobilier de la caisse : schéma directeur immobilier, acquisitions, cessions, baux, réduction des surfaces, décret tertiaire et OPERAT, décret BACS, accessibilité, énergie des bâtiments.
 
 ## Décembre 2026
 
+- **mer. 30 déc.** · [Audit énergétique : un plan d'action cadré, publié dans le rapport annuel](../veille/2026-12/2026-12-30/audit-energetique-un-plan-d-action-cadre-publie-dans-le-rapp.md) <sub>· Immobilier & énergie · **Toutes les caisses** · 10/10</sub>
+- **mer. 30 déc.** · [CEE : évolution des bonifications de quatre fiches au 1er janvier 2027](../veille/2026-12/2026-12-30/cee-evolution-des-bonifications-de-quatre-fiches-au-1er-janv.md) <sub>· Immobilier & énergie · **Toutes les caisses** · 8/10</sub>
 - **lun. 28 déc.** · [Décret BACS : report à 2030 annoncé, texte de l'article inaccessible](../veille/2026-12/2026-12-28/decret-bacs-report-a-2030-annonce-texte-de-l-article-inacces.md) <sub>· Immobilier & énergie · **Toutes les caisses** · 6.8/10</sub>
 - **jeu. 17 déc.** · [Décret BACS : la France loin des 100 000 GTB visées pour 2030](../veille/2026-12/2026-12-17/decret-bacs-la-france-loin-des-100-000-gtb-visees-pour-2030.md) <sub>· Immobilier & énergie · **Toutes les caisses** · 6.8/10</sub>
 - **lun. 14 déc.** · [Urbanisme : deux mentions ajoutées au dossier de demande, une condition d'enquête publique](../veille/2026-12/2026-12-14/urbanisme-deux-mentions-ajoutees-au-dossier-de-demande-une-c.md) <sub>· Immobilier & énergie · 7.5/10</sub>

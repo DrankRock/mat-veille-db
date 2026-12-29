@@ -2,7 +2,13 @@
 
 # Décembre 2026
 
-<sub>‹ [Novembre 2026](../2026-11/README.md) · 28 éditions · 50 actus</sub>
+<sub>‹ [Novembre 2026](../2026-11/README.md) · 29 éditions · 53 actus</sub>
+
+## [Mercredi 30 décembre 2026](2026-12-30.md)
+
+- [Audit énergétique : un plan d'action cadré, publié dans le rapport annuel](2026-12-30/audit-energetique-un-plan-d-action-cadre-publie-dans-le-rapp.md) <sub>· `Patrimoine` · Immobilier & énergie · **Toutes les caisses** · Journal officiel (Légifrance) · 10/10</sub>
+- [ESUS : un décret liste les catégories d'entreprises présumées éligibles](2026-12-30/esus-un-decret-liste-les-categories-d-entreprises-presumees.md) <sub>· `Achats` · Achat durable · **Toutes les caisses** · Journal officiel (Légifrance) · 9/10</sub>
+- [CEE : évolution des bonifications de quatre fiches au 1er janvier 2027](2026-12-30/cee-evolution-des-bonifications-de-quatre-fiches-au-1er-janv.md) <sub>· `Patrimoine` · Immobilier & énergie · **Toutes les caisses** · Journal officiel (Légifrance) · 8/10</sub>
 
 ## [Mardi 29 décembre 2026](2026-12-29.md)
 
