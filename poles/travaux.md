@@ -2,12 +2,14 @@
 
 # Travaux & maintenance
 
-<sub>31 actus · priorité haute</sub>
+<sub>33 actus · priorité haute</sub>
 
 > Marchés de travaux et de maintenance des bâtiments, suivis avec la direction : CCAG travaux, réception des travaux, garanties, maintenance multitechnique, contrôles réglementaires, sécurité incendie, amiante, indices BT.
 
 ## Décembre 2026
 
+- **jeu. 31 déc.** · [REP du bâtiment : les produits réservés au génie civil et aux travaux publics visés](../veille/2026-12/2026-12-31/rep-du-batiment-les-produits-reserves-au-genie-civil-et-aux.md) <sub>· Travaux & maintenance · 7.5/10</sub>
+- **jeu. 31 déc.** · [Réception « sous réserves » des travaux : le texte source n'a pas pu être récupéré](../veille/2026-12/2026-12-31/reception-sous-reserves-des-travaux-le-texte-source-n-a-pas.md) <sub>· Exécution des marchés · **Utile CPAM** · 6.3/10</sub>
 - **ven. 25 déc.** · [Travail dissimulé : les maîtres d'ouvrage devraient contrôler leurs sous-traitants dès 5 000 €](../veille/2026-12/2026-12-25/travail-dissimule-les-maitres-d-ouvrage-devraient-controler.md) <sub>· Exécution des marchés · 6.3/10</sub>
 - **mer. 23 déc.** · [Marchés publics : le CCGT de contrôle technique est abrogé](../veille/2026-12/2026-12-23/marches-publics-le-ccgt-de-controle-technique-est-abroge.md) <sub>· Travaux & maintenance · **Toutes les caisses** · 10/10</sub>
 - **mer. 23 déc.** · [Marchés de travaux : le dérapage prévisible du chantier compte dès l'estimation](../veille/2026-12/2026-12-23/marches-de-travaux-le-derapage-previsible-du-chantier-compte.md) <sub>· Procédures · **Toutes les caisses** · 9.5/10</sub>

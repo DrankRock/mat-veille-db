@@ -2,7 +2,13 @@
 
 # Décembre 2026
 
-<sub>‹ [Novembre 2026](../2026-11/README.md) · 29 éditions · 53 actus</sub>
+<sub>‹ [Novembre 2026](../2026-11/README.md) · 30 éditions · 56 actus</sub>
+
+## [Jeudi 31 décembre 2026](2026-12-31.md)
+
+- [REP du bâtiment : les produits réservés au génie civil et aux travaux publics visés](2026-12-31/rep-du-batiment-les-produits-reserves-au-genie-civil-et-aux.md) <sub>· `Travaux & maintenance` · Travaux & maintenance · Journal officiel (Légifrance) · 7.5/10</sub>
+- [Made in Europe : le Parlement veut des seuils de composants européens dans les marchés](2026-12-31/made-in-europe-le-parlement-veut-des-seuils-de-composants-eu.md) <sub>· `Achats` · Europe · EFE Droit des contrats publics · 7/10</sub>
+- [Réception « sous réserves » des travaux : le texte source n'a pas pu être récupéré](2026-12-31/reception-sous-reserves-des-travaux-le-texte-source-n-a-pas.md) <sub>· `Travaux & maintenance` · Exécution des marchés · **Utile CPAM** · Landot & associés · 6.3/10</sub>
 
 ## [Mercredi 30 décembre 2026](2026-12-30.md)
 

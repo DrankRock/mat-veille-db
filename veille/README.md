@@ -2,12 +2,13 @@
 
 # Toutes les éditions
 
-<sub>79 éditions · 157 actus depuis le 28 septembre 2026</sub>
+<sub>80 éditions · 160 actus depuis le 28 septembre 2026</sub>
 
 ## [Décembre 2026](2026-12/README.md)
 
 | Jour | Actus | À la une |
 | --- | --- | --- |
+| [jeu. 31 déc.](2026-12/2026-12-31.md) | 3 | [REP du bâtiment : les produits réservés au génie civil et aux travaux publics visés](2026-12/2026-12-31/rep-du-batiment-les-produits-reserves-au-genie-civil-et-aux.md) |
 | [mer. 30 déc.](2026-12/2026-12-30.md) | 3 | [Audit énergétique : un plan d'action cadré, publié dans le rapport annuel](2026-12/2026-12-30/audit-energetique-un-plan-d-action-cadre-publie-dans-le-rapp.md) |
 | [mar. 29 déc.](2026-12/2026-12-29.md) | 2 | [Nombre de pages du mémoire technique : ce n'est pas un sous-critère de notation](2026-12/2026-12-29/nombre-de-pages-du-memoire-technique-ce-n-est-pas-un-sous-cr.md) |
 | [lun. 28 déc.](2026-12/2026-12-28.md) | 1 | [Décret BACS : report à 2030 annoncé, texte de l'article inaccessible](2026-12/2026-12-28/decret-bacs-report-a-2030-annonce-texte-de-l-article-inacces.md) |
