@@ -2,7 +2,7 @@
 
 # Décembre 2026
 
-<sub>‹ [Novembre 2026](../2026-11/README.md) · 30 éditions · 56 actus</sub>
+<sub>‹ [Novembre 2026](../2026-11/README.md) · 30 éditions · 56 actus · [Janvier 2027](../2027-01/README.md) ›</sub>
 
 ## [Jeudi 31 décembre 2026](2026-12-31.md)
 

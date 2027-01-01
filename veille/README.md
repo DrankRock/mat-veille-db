@@ -2,7 +2,13 @@
 
 # Toutes les éditions
 
-<sub>80 éditions · 160 actus depuis le 28 septembre 2026</sub>
+<sub>81 éditions · 161 actus depuis le 28 septembre 2026</sub>
+
+## [Janvier 2027](2027-01/README.md)
+
+| Jour | Actus | À la une |
+| --- | --- | --- |
+| [sam. 2 janv.](2027-01/2027-01-02.md) | 1 | [Incendie dans les bâtiments à usage professionnel : nouveau règlement de sécurité](2027-01/2027-01-02/incendie-dans-les-batiments-a-usage-professionnel-nouveau-re.md) |
 
 ## [Décembre 2026](2026-12/README.md)
 

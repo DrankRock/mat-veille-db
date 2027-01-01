@@ -2,9 +2,13 @@
 
 # Patrimoine
 
-<sub>15 actus · priorité haute</sub>
+<sub>16 actus · priorité haute</sub>
 
 > Gestion du parc immobilier de la caisse : schéma directeur immobilier, acquisitions, cessions, baux, réduction des surfaces, décret tertiaire et OPERAT, décret BACS, accessibilité, énergie des bâtiments.
+
+## Janvier 2027
+
+- **sam. 2 janv.** · [Incendie dans les bâtiments à usage professionnel : nouveau règlement de sécurité](../veille/2027-01/2027-01-02/incendie-dans-les-batiments-a-usage-professionnel-nouveau-re.md) <sub>· Travaux & maintenance · **Toutes les caisses** · 10/10</sub>
 
 ## Décembre 2026
 

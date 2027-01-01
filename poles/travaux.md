@@ -2,9 +2,13 @@
 
 # Travaux & maintenance
 
-<sub>33 actus · priorité haute</sub>
+<sub>34 actus · priorité haute</sub>
 
 > Marchés de travaux et de maintenance des bâtiments, suivis avec la direction : CCAG travaux, réception des travaux, garanties, maintenance multitechnique, contrôles réglementaires, sécurité incendie, amiante, indices BT.
+
+## Janvier 2027
+
+- **sam. 2 janv.** · [Incendie dans les bâtiments à usage professionnel : nouveau règlement de sécurité](../veille/2027-01/2027-01-02/incendie-dans-les-batiments-a-usage-professionnel-nouveau-re.md) <sub>· Travaux & maintenance · **Toutes les caisses** · 10/10</sub>
 
 ## Décembre 2026
 
